@@ -4,7 +4,7 @@ import LegalShell from "@/components/LegalShell";
 export const metadata: Metadata = {
   title: "Brisanje naloga",
   description:
-    "Kako da zatražiš brisanje svog INNERA naloga i podataka — iz aplikacije ili putem imejla.",
+    "Kako da zatražiš brisanje svog INNERA naloga i podataka, iz aplikacije ili putem imejla.",
 };
 
 export default function BrisanjeNaloga() {
@@ -76,7 +76,7 @@ export default function BrisanjeNaloga() {
       <div className="callout">
         <p>
           <strong>Važno:</strong> Nakon konačnog brisanja podaci se ne mogu
-          vratiti. U MVP verziji ne postoji izvoz podataka kao fajla, ali pre
+          vratiti. Trenutno ne postoji izvoz podataka kao fajla, ali pre
           završetka brisanja možeš podneti zakonski zahtev za pristup ili kopiju
           svojih podataka na{" "}
           <a href="mailto:app.innera@gmail.com">app.innera@gmail.com</a>.

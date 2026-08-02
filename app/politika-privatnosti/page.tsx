@@ -4,7 +4,7 @@ import LegalShell from "@/components/LegalShell";
 export const metadata: Metadata = {
   title: "Politika privatnosti",
   description:
-    "Politika privatnosti INNERA mobilne aplikacije i internet stranice — MVP verzija.",
+    "Politika privatnosti INNERA mobilne aplikacije i internet stranice.",
 };
 
 // Žuto označena polja iz radnog nacrta prikazana su kao <mark> dok se ne popune.
@@ -12,19 +12,19 @@ export default function PolitikaPrivatnosti() {
   return (
     <LegalShell
       title="Politika privatnosti"
-      subtitle="INNERA mobilna aplikacija i internet stranica — MVP verzija · Datum početka primene: [biće objavljen pre početka primene]"
+      subtitle="INNERA mobilna aplikacija i internet stranica · Datum početka primene: [biće objavljen pre početka primene]"
     >
       <h2 id="o-politici">1. O ovoj Politici</h2>
       <p>
-        Ova Politika privatnosti objašnjava kako se u okviru MVP verzije mobilne
+        Ova Politika privatnosti objašnjava kako se u okviru mobilne
         aplikacije INNERA i prateće internet stranice prikupljaju, koriste, čuvaju,
         štite i dele podaci o ličnosti korisnika i odobrenih stručnjaka.
       </p>
       <p>
         INNERA je digitalni alat koji punoletnom korisniku omogućava da vodi
         strukturirani dnevnik raspoloženja, emocija i iskustava između terapijskih
-        seansi. Korisnik u MVP-u pristupa aplikaciji samo na poziv odobrenog
-        terapeuta i nakon administratorskog odobrenja. Svi dnevnički unosi u MVP-u
+        seansi. Korisnik pristupa aplikaciji samo na poziv odobrenog
+        terapeuta i nakon administratorskog odobrenja. Svi dnevnički unosi
         dostupni su povezanom terapeutu.
       </p>
       <div className="callout">
@@ -32,7 +32,7 @@ export default function PolitikaPrivatnosti() {
           <strong>POSEBNO VAŽNO:</strong> Dnevnički unosi mogu sadržati podatke o
           mentalnom i emocionalnom stanju i druge posebno osetljive podatke.
           Korisnik pri registraciji daje izričit pristanak na njihovu obradu na
-          način opisan u ovoj Politici. Bez tog pristanka osnovne funkcije MVP-a ne
+          način opisan u ovoj Politici. Bez tog pristanka osnovne funkcije aplikacije ne
           mogu biti pružene.
         </p>
       </div>
@@ -61,7 +61,7 @@ export default function PolitikaPrivatnosti() {
         navedenog rukovaoca.
       </p>
 
-      <h2 id="namena">3. Kome je MVP namenjen</h2>
+      <h2 id="namena">3. Kome je aplikacija namenjena</h2>
       <ul>
         <li>Isključivo punoletnim licima (18+) koja se nalaze u Republici Srbiji.</li>
         <li>
@@ -75,9 +75,9 @@ export default function PolitikaPrivatnosti() {
       </ul>
       <p>
         Aplikacija može biti vidljiva u prodavnicama aplikacija i van Srbije i može
-        imati srpski, engleski i ruski interfejs, ali se tokom MVP faze pristup
+        imati srpski, engleski i ruski interfejs, ali se trenutno pristup
         odobrava samo korisnicima u Srbiji. Korisnicima mlađim od 18 godina pristup
-        MVP-u nije dozvoljen.
+        aplikaciji nije dozvoljen.
       </p>
 
       <h2 id="podaci">4. Koje podatke prikupljamo</h2>
@@ -97,7 +97,7 @@ export default function PolitikaPrivatnosti() {
         <li>podaci o prijavama, promeni/resetovanju lozinke i aktivnim sesijama.</li>
       </ul>
       <p>
-        U MVP-u ne prikupljamo profilnu fotografiju, broj telefona, preciznu
+        Ne prikupljamo profilnu fotografiju, broj telefona, preciznu
         lokaciju, audio-snimke niti dokumente običnog korisnika.
       </p>
 
@@ -111,7 +111,7 @@ export default function PolitikaPrivatnosti() {
         <li>automatski tromesečni lični sažetak nakon približno 90 dana korišćenja.</li>
       </ul>
       <p>
-        Svi navedeni unosi u MVP-u vidljivi su povezanom terapeutu. Ne postoji
+        Svi navedeni unosi vidljivi su povezanom terapeutu. Ne postoji
         opcija „Samo za mene“. INNERA nije društvena mreža: ovi podaci nisu javni i
         nisu vidljivi drugim korisnicima.
       </p>
@@ -129,7 +129,7 @@ export default function PolitikaPrivatnosti() {
         </li>
       </ul>
       <p>
-        U MVP-u ne sprovodimo digitalnu verifikaciju diploma i sertifikata i ne
+        Ne sprovodimo digitalnu verifikaciju diploma i sertifikata i ne
         čuvamo kopije tih dokumenata. Terapeuti se uključuju kroz neposredan
         kontakt i lično odobrenje administratora.
       </p>
@@ -257,10 +257,10 @@ export default function PolitikaPrivatnosti() {
         Sadržaj dnevnika može otkriti podatke o mentalnom ili fizičkom zdravlju,
         seksualnom životu, uverenjima, porodičnim odnosima ili druge posebno
         osetljive informacije. Takve podatke obrađujemo samo u obimu potrebnom za
-        funkcije MVP-a i na osnovu izričitog pristanka korisnika.
+        funkcije aplikacije i na osnovu izričitog pristanka korisnika.
       </p>
       <p>
-        Korisnik pri registraciji dobija jasno obaveštenje da su svi unosi u MVP-u
+        Korisnik pri registraciji dobija jasno obaveštenje da su svi unosi
         dostupni njegovom povezanom terapeutu. Pristup imaju samo korisnik,
         povezani terapeut i izuzetno ovlašćena lica kada je pristup nužan radi
         tehničkog problema, bezbednosnog incidenta, sprečavanja zloupotrebe ili
@@ -277,9 +277,9 @@ export default function PolitikaPrivatnosti() {
 
       <h2 id="terapeut">8. Odnos sa povezanim terapeutom</h2>
       <p>
-        MVP korisnik može imati samo jednog povezanog terapeuta. Terapeut poziva
+        Korisnik može imati samo jednog povezanog terapeuta. Terapeut poziva
         korisnika putem linka, administrator odobrava nalog, a povezivanje je uslov
-        za korišćenje MVP-a.
+        za korišćenje aplikacije.
       </p>
       <p>
         Terapeut je nezavisan stručnjak i samostalno odgovara za svoj profesionalni
@@ -290,12 +290,12 @@ export default function PolitikaPrivatnosti() {
       <p>
         Terapeut u okviru aplikacije može videti sve dnevničke unose klijenta,
         koristiti opciju „Priprema za seansu“, unositi beleške o seansi i
-        upravljati terminima. U MVP-u nema preuzimanja dnevnika, sažetaka ili
+        upravljati terminima. Nema preuzimanja dnevnika, sažetaka ili
         beležaka kao fajla.
       </p>
       <p>
         Ako se veza sa terapeutom prekine, korisnik više ne ispunjava osnovni uslov
-        MVP pristupa. Administrator može ograničiti pristup, ponuditi povezivanje
+        pristupa. Administrator može ograničiti pristup, ponuditi povezivanje
         sa drugim odobrenim terapeutom ili, nakon potvrde korisnika, pokrenuti
         brisanje naloga.
       </p>
@@ -394,7 +394,7 @@ export default function PolitikaPrivatnosti() {
       <h2 id="prenosi">11. Serveri i međunarodni prenosi</h2>
       <p>
         Podaci će se čuvati na zasebnom serveru namenjenom aplikaciji INNERA.
-        Država i lokacija servera: Nemačka — AWS data-centar Frankfurt (region
+        Država i lokacija servera: Nemačka, AWS data-centar Frankfurt (region
         eu-central-1). Podaci se čuvaju i obrađuju u Nemačkoj (EU).
       </p>
       <p>
@@ -440,7 +440,7 @@ export default function PolitikaPrivatnosti() {
         <tbody>
           <tr>
             <td>Aktivan nalog, dnevnik, beleške i sažeci</td>
-            <td>dok je nalog aktivan i dok su potrebni za MVP funkcije</td>
+            <td>dok je nalog aktivan i dok su potrebni za funkcije aplikacije</td>
           </tr>
           <tr>
             <td>Nakon potvrđenog zahteva za brisanje</td>
@@ -479,10 +479,10 @@ export default function PolitikaPrivatnosti() {
         </tbody>
       </table>
       <p>
-        U MVP-u, kada korisnik potvrdi brisanje naloga, iz INNERA sistema brišu se
+        Kada korisnik potvrdi brisanje naloga, iz INNERA sistema brišu se
         njegov nalog, svi dnevnički unosi, korisnički i terapeutski AI sažeci,
         termini i beleške terapeuta povezane sa tim nalogom, uz navedene tehničke
-        rokove. U MVP-u nema funkcije preuzimanja ili izvoza tih podataka kao
+        rokove. Nema funkcije preuzimanja ili izvoza tih podataka kao
         fajla.
       </p>
 
@@ -539,7 +539,7 @@ export default function PolitikaPrivatnosti() {
 
       <h2 id="obavestenja">16. Obaveštenja i komunikacija</h2>
       <p>
-        MVP može slati funkcionalne poruke: potvrdu imejla, resetovanje lozinke,
+        Aplikacija može slati funkcionalne poruke: potvrdu imejla, resetovanje lozinke,
         obaveštenja o nalogu, pozivu/povezivanju, terminima, otkazivanju,
         bezbednosnim incidentima i važnim izmenama pravnih dokumenata. Ne šaljemo
         marketinške imejlove niti promotivne poruke.

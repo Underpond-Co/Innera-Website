@@ -5,10 +5,10 @@ import Image from "next/image";
 import { useState } from "react";
 
 const links = [
-  { href: "/#funkcije", label: "Funkcije" },
-  { href: "/#kako-radi", label: "Kako radi" },
-  { href: "/politika-privatnosti", label: "Privatnost" },
-  { href: "/uslovi-koriscenja", label: "Uslovi" },
+  { href: "/#funkcije", label: "Funkcije", anchor: true },
+  { href: "/#kako-radi", label: "Kako radi", anchor: true },
+  { href: "/politika-privatnosti", label: "Privatnost", anchor: false },
+  { href: "/uslovi-koriscenja", label: "Uslovi", anchor: false },
 ];
 
 export default function SiteHeader() {
@@ -25,21 +25,31 @@ export default function SiteHeader() {
         </Link>
 
         <nav className="hidden md:flex items-center gap-8">
-          {links.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              className="text-sm font-medium text-muted hover:text-brand transition-colors"
-            >
-              {l.label}
-            </Link>
-          ))}
-          <Link
+          {links.map((l) =>
+            l.anchor ? (
+              <a
+                key={l.href}
+                href={l.href}
+                className="text-sm font-medium text-muted hover:text-brand transition-colors"
+              >
+                {l.label}
+              </a>
+            ) : (
+              <Link
+                key={l.href}
+                href={l.href}
+                className="text-sm font-medium text-muted hover:text-brand transition-colors"
+              >
+                {l.label}
+              </Link>
+            )
+          )}
+          <a
             href="/#preuzmi"
             className="bg-brand hover:bg-brand-deep text-white text-sm font-bold px-5 py-2.5 rounded-2xl transition-colors"
           >
             Preuzmi aplikaciju
-          </Link>
+          </a>
         </nav>
 
         <button
@@ -59,23 +69,34 @@ export default function SiteHeader() {
 
       {open && (
         <nav className="md:hidden border-t border-sky-start/40 bg-white px-6 py-4 flex flex-col gap-4">
-          {links.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              className="text-sm font-medium text-muted"
-              onClick={() => setOpen(false)}
-            >
-              {l.label}
-            </Link>
-          ))}
-          <Link
+          {links.map((l) =>
+            l.anchor ? (
+              <a
+                key={l.href}
+                href={l.href}
+                className="text-sm font-medium text-muted"
+                onClick={() => setOpen(false)}
+              >
+                {l.label}
+              </a>
+            ) : (
+              <Link
+                key={l.href}
+                href={l.href}
+                className="text-sm font-medium text-muted"
+                onClick={() => setOpen(false)}
+              >
+                {l.label}
+              </Link>
+            )
+          )}
+          <a
             href="/#preuzmi"
             className="bg-brand text-white text-sm font-bold px-5 py-2.5 rounded-2xl text-center"
             onClick={() => setOpen(false)}
           >
             Preuzmi aplikaciju
-          </Link>
+          </a>
         </nav>
       )}
     </header>

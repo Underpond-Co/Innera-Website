@@ -6,14 +6,14 @@ import SiteFooter from "@/components/SiteFooter";
 export const metadata: Metadata = {
   metadataBase: new URL("https://innera-app.com"),
   title: {
-    default: "INNERA — Tvoj unutrašnji prostor",
+    default: "INNERA - Tvoj unutrašnji prostor",
     template: "%s | INNERA",
   },
   description:
     "INNERA je mobilna aplikacija za vođenje strukturiranog dnevnika raspoloženja i emocija između terapijskih seansi, povezana sa tvojim terapeutom.",
   icons: { icon: "/logo-cloud.svg" },
   openGraph: {
-    title: "INNERA — Tvoj unutrašnji prostor",
+    title: "INNERA - Tvoj unutrašnji prostor",
     description:
       "Strukturirani dnevnik raspoloženja i emocija između terapijskih seansi, povezan sa tvojim terapeutom.",
     url: "https://innera-app.com",

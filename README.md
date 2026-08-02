@@ -1,6 +1,6 @@
 # INNERA Website
 
-Javni sajt za mobilnu aplikaciju **INNERA** (innera-app.com) — potreban za objavu aplikacije na App Store i Google Play.
+Javni sajt za mobilnu aplikaciju **INNERA** (innera-app.com), potreban za objavu aplikacije na App Store i Google Play.
 
 ## Stranice
 
@@ -11,7 +11,7 @@ Javni sajt za mobilnu aplikaciju **INNERA** (innera-app.com) — potreban za obj
 | `/uslovi-koriscenja` | Uslovi korišćenja |
 | `/brisanje-naloga` | Javna stranica za zahtev za brisanje naloga (obavezno za Google Play Data Safety) |
 
-Žuto označena polja iz pravnog nacrta koja još nisu popunjena prikazana su na sajtu kao žuti `<mark>` elementi — pretraži `<mark>` u `app/politika-privatnosti/page.tsx` i `app/uslovi-koriscenja/page.tsx` kada budu poznati konačni podaci.
+Žuto označena polja iz pravnog nacrta koja još nisu popunjena prikazana su na sajtu kao žuti `<mark>` elementi. Pretraži `<mark>` u `app/politika-privatnosti/page.tsx` i `app/uslovi-koriscenja/page.tsx` kada budu poznati konačni podaci.
 
 ## Tehnologije
 

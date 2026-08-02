@@ -4,7 +4,7 @@ import LegalShell from "@/components/LegalShell";
 export const metadata: Metadata = {
   title: "Uslovi korišćenja",
   description:
-    "Uslovi korišćenja INNERA mobilne aplikacije i internet stranice — MVP verzija.",
+    "Uslovi korišćenja INNERA mobilne aplikacije i internet stranice.",
 };
 
 // Žuto označena polja iz radnog nacrta prikazana su kao <mark> dok se ne popune.
@@ -12,11 +12,11 @@ export default function UsloviKoriscenja() {
   return (
     <LegalShell
       title="Uslovi korišćenja"
-      subtitle="INNERA mobilna aplikacija i internet stranica — MVP verzija · Datum početka primene: [biće objavljen pre početka primene]"
+      subtitle="INNERA mobilna aplikacija i internet stranica · Datum početka primene: [biće objavljen pre početka primene]"
     >
       <h2 id="prihvatanje">1. Prihvatanje Uslova</h2>
       <p>
-        Ovi Uslovi uređuju pristup i korišćenje MVP verzije aplikacije INNERA.
+        Ovi Uslovi uređuju pristup i korišćenje aplikacije INNERA.
         Kreiranjem naloga i označavanjem kućice „Prihvatam Uslove korišćenja
         aplikacije INNERA“, korisnik zaključuje elektronski ugovor sa pružaocem
         usluge: Marko Srdanović, fizičko lice, Pavla Orlovića b.b., 15350 Bogatić,
@@ -25,24 +25,24 @@ export default function UsloviKoriscenja() {
       <p>
         Korisnik posebno potvrđuje Politiku privatnosti i daje izričit pristanak za
         obradu podataka o mentalnom i emocionalnom stanju. Ako ne prihvata Uslove
-        ili ne daje pristanak neophodan za osnovne funkcije, ne može koristiti MVP.
+        ili ne daje pristanak neophodan za osnovne funkcije, ne može koristiti aplikaciju.
       </p>
 
-      <h2 id="priroda">2. Priroda i obim MVP usluge</h2>
+      <h2 id="priroda">2. Priroda i obim usluge</h2>
       <p>
-        INNERA MVP je besplatan, kontrolisan digitalni alat za podršku kontinuitetu
+        INNERA je besplatan, kontrolisan digitalni alat za podršku kontinuitetu
         između terapijskih seansi. Obuhvata naloge klijenta i terapeuta,
         strukturirani dnevnik, uvid terapeuta u unose, AI „Pripremu za seansu“,
         beleške terapeuta, kalendar, podsetnike, podršku i osnovnu administraciju.
       </p>
       <p>
-        MVP ne uključuje javnu pretragu terapeuta, javne profile, ocene, naplatu,
+        Aplikacija ne uključuje javnu pretragu terapeuta, javne profile, ocene, naplatu,
         pretplate, čet, pozive, „Dežurnog psihologa“, profile sa fotografijama,
         lokaciju, više terapeuta, privatne unose „Samo za mene“, izvoz fajlova niti
         druge funkcije planirane za buduće verzije.
       </p>
       <p>
-        INNERA može menjati ili unapređivati MVP kroz ažuriranja. Planirano
+        INNERA može menjati ili unapređivati aplikaciju kroz ažuriranja. Planirano
         trajanje testiranja nije javno garantovani rok i korisnički pristup nema
         unapred određeni datum isteka, osim ako je nalog suspendovan, ugašen ili
         više ne ispunjava uslove kontrolisanog pristupa.
@@ -55,7 +55,7 @@ export default function UsloviKoriscenja() {
         <li>Administrator INNERA mora odobriti nalog.</li>
         <li>Korisnik mora verifikovati imejl adresu.</li>
         <li>Korisnik mora biti povezan sa jednim odobrenim terapeutom.</li>
-        <li>Pristup je tokom MVP-a namenjen korisnicima u Srbiji.</li>
+        <li>Pristup je trenutno namenjen korisnicima u Srbiji.</li>
       </ul>
       <p>
         Administrator može odobriti ili odbiti zahtev za pristup prema
@@ -82,7 +82,7 @@ export default function UsloviKoriscenja() {
 
       <h2 id="dnevnik">5. Dnevnik i vidljivost terapeutu</h2>
       <p>
-        Korisnik razume i prihvata da su u MVP verziji svi dnevnički unosi dostupni
+        Korisnik razume i prihvata da su svi dnevnički unosi dostupni
         povezanom terapeutu. Ne postoji privatni režim „Samo za mene“. Korisnik ne
         treba da unosi podatke koje ne želi da njegov povezani terapeut vidi.
       </p>
@@ -112,10 +112,10 @@ export default function UsloviKoriscenja() {
         sami po sebi nisu dijagnoza, nalaz, terapijski plan niti zvanična
         zdravstvena dokumentacija. Ako terapeut ima obavezu vođenja zvanične
         dokumentacije, vodi je u skladu sa sopstvenim pravnim i profesionalnim
-        obavezama izvan INNERA MVP-a.
+        obavezama izvan aplikacije INNERA.
       </p>
       <p>
-        Korisnik u MVP-u može biti povezan samo sa jednim terapeutom. Terapeut u
+        Korisnik može biti povezan samo sa jednim terapeutom. Terapeut u
         aplikaciji vidi ime i prezime korisnika, dnevničke unose, termine, AI
         pripreme i sopstvene beleške.
       </p>
@@ -164,7 +164,7 @@ export default function UsloviKoriscenja() {
       <p>
         Zaključana beleška može biti korišćena kao kontekst za narednu AI pripremu
         radi kontinuiteta, ali AI ne menja originalni tekst. Ako korisnik obriše
-        nalog u MVP-u, beleške povezane sa tim nalogom brišu se iz INNERA sistema u
+        nalog, beleške povezane sa tim nalogom brišu se iz INNERA sistema u
         rokovima utvrđenim Politikom privatnosti.
       </p>
 
@@ -178,7 +178,7 @@ export default function UsloviKoriscenja() {
       </p>
       <p>
         Korisnici i terapeuti mogu slati komentare i predloge. INNERA može
-        koristiti anonimizovane povratne informacije i zbirne rezultate MVP
+        koristiti anonimizovane povratne informacije i zbirne rezultate
         testiranja za unapređenje i predstavljanje aplikacije, bez identiteta i bez
         sadržaja dnevnika.
       </p>
@@ -222,7 +222,7 @@ export default function UsloviKoriscenja() {
       </p>
       <p>
         Administrator može ugasiti nalog zbog ozbiljnog ili ponovljenog kršenja
-        Uslova, prestanka uslova kontrolisanog MVP pristupa, zahteva korisnika ili
+        Uslova, prestanka uslova kontrolisanog pristupa, zahteva korisnika ili
         drugih opravdanih pravnih i bezbednosnih razloga.
       </p>
 
@@ -231,10 +231,10 @@ export default function UsloviKoriscenja() {
         Korisnik može pokrenuti brisanje naloga iz aplikacije. Podrška može
         proveriti identitet i potvrditi da korisnik razume posledice. Brisanje
         obuhvata nalog, dnevnik, termine, AI sažetke i beleške terapeuta koje se
-        čuvaju u INNERA MVP sistemu, u rokovima iz Politike privatnosti.
+        čuvaju u INNERA sistemu, u rokovima iz Politike privatnosti.
       </p>
       <p>
-        Nakon konačnog brisanja podaci se ne mogu vratiti. U MVP-u ne postoji
+        Nakon konačnog brisanja podaci se ne mogu vratiti. Ne postoji
         automatsko preuzimanje ili izvoz podataka kao fajla pre brisanja, ne
         dovodeći u pitanje zakonska prava korisnika na pristup podacima pre nego
         što je brisanje završeno.
