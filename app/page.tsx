@@ -437,7 +437,7 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row gap-3">
                 <Link
                   href="/politika-privatnosti"
-                  className="bg-gold hover:bg-[#c99a48] text-navy text-center font-bold px-7 py-3.5 rounded-2xl transition-colors"
+                  className="bg-gold hover:bg-[#8fafc2] text-navy text-center font-bold px-7 py-3.5 rounded-2xl transition-colors"
                 >
                   Politika privatnosti
                 </Link>

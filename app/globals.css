@@ -6,7 +6,7 @@
   --navy-2: #14324f;
   --blue: #396487; /* Brand blue */
   --brand: #3e8fc2; /* link / interakcija plava iz aplikacije */
-  --gold: #dbac5b; /* Brand yellow — akcenat */
+  --gold: #a6c0ce; /* akcenat — svetloplava iz logoa */
   --ink: #0d2742;
   --muted: #71717b;
   --border-soft: rgba(62, 143, 194, 0.2); /* #3e8fc233 */
@@ -62,7 +62,7 @@ body {
 }
 
 .glow-gold {
-  background: rgba(219, 172, 91, 0.18);
+  background: rgba(166, 192, 206, 0.18);
 }
 
 .glow-sky {
