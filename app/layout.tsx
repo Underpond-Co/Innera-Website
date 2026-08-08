@@ -11,7 +11,31 @@ export const metadata: Metadata = {
   },
   description:
     "INNERA je mobilna aplikacija za vođenje strukturiranog dnevnika raspoloženja i emocija između terapijskih seansi, povezana sa tvojim terapeutom.",
-  icons: { icon: "/logo-cloud.svg" },
+  keywords: [
+    "INNERA",
+    "dnevnik raspoloženja",
+    "mentalno zdravlje",
+    "psihoterapija",
+    "terapija",
+    "dnevnik emocija",
+    "aplikacija za terapiju",
+    "podrška između seansi",
+  ],
+  applicationName: "INNERA",
+  authors: [{ name: "INNERA" }],
+  creator: "INNERA",
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+    },
+  },
   openGraph: {
     title: "INNERA - Tvoj unutrašnji prostor",
     description:
@@ -20,6 +44,44 @@ export const metadata: Metadata = {
     siteName: "INNERA",
     locale: "sr_RS",
     type: "website",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: "INNERA - Tvoj unutrašnji prostor",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "INNERA - Tvoj unutrašnji prostor",
+    description:
+      "Strukturirani dnevnik raspoloženja i emocija između terapijskih seansi, povezan sa tvojim terapeutom.",
+    images: ["/og.png"],
+  },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  name: "INNERA",
+  description:
+    "Strukturirani dnevnik raspoloženja i emocija između terapijskih seansi, povezan sa tvojim terapeutom.",
+  operatingSystem: "iOS, Android",
+  applicationCategory: "HealthApplication",
+  inLanguage: "sr",
+  offers: {
+    "@type": "Offer",
+    price: "0",
+    priceCurrency: "EUR",
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "INNERA",
+    url: "https://innera-app.com",
+    logo: "https://innera-app.com/logo-mark.png",
+    email: "app.innera@gmail.com",
   },
 };
 
@@ -34,6 +96,10 @@ export default function RootLayout({
         <link
           href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700,900&display=swap"
           rel="stylesheet"
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
       <body className="min-h-full flex flex-col">

@@ -1,26 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
-
-function FeatureIcon({ children }: { children: React.ReactNode }) {
-  return (
-    <span className="inline-flex items-center justify-center size-12 rounded-2xl bg-white text-brand shadow-soft mb-5 shrink-0">
-      <svg
-        width="24"
-        height="24"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        aria-hidden
-      >
-        {children}
-      </svg>
-    </span>
-  );
-}
+import Wave from "@/components/Wave";
+import AnimatedIcon, { type AnimatedIconName } from "@/components/AnimatedIcon";
 
 function StoreBadges({ className = "" }: { className?: string }) {
   return (
@@ -61,20 +43,46 @@ const steps = [
   },
 ];
 
+const therapistFeatures: {
+  title: string;
+  text: string;
+  icon: AnimatedIconName;
+}[] = [
+  {
+    title: "Svi klijenti na jednom mestu",
+    text: "Lista klijenata sa statusom unosa, poslednjom aktivnošću i brzim pristupom svakom dosijeu.",
+    icon: "users",
+  },
+  {
+    title: "Trend raspoloženja klijenta",
+    text: "Pregled poslednjih 7 dana na jedan pogled: promene tona, broj unosa i ritam beleženja.",
+    icon: "chart",
+  },
+  {
+    title: "AI sažeci pre seanse",
+    text: "Umesto čitanja svih unosa, dobijaš sažetak nedelje: teme koje se ponavljaju i predloge za razgovor.",
+    icon: "sparkle",
+  },
+  {
+    title: "Termini i podsetnici",
+    text: "Kalendar seansi sa potvrdama, otkazivanjima i automatskim podsetnicima za klijente.",
+    icon: "calendar",
+  },
+];
+
 export default function Home() {
   return (
     <>
-      {/* ============ HERO ============ */}
-      <section className="sky-gradient relative overflow-hidden min-h-[calc(100vh-4rem)] flex items-center">
-        {/* decorative glows */}
-        <div className="glow glow-white w-[480px] h-[480px] -top-40 -left-40" />
-        <div className="glow glow-brand w-[420px] h-[420px] top-1/3 -right-32" />
-        <div className="glow glow-white w-[360px] h-[360px] -bottom-32 left-1/3" />
+      {/* ============ HERO (navy + talas kao u aplikaciji) ============ */}
+      <section className="relative overflow-hidden bg-navy text-white min-h-screen pt-16 flex flex-col">
+        <div className="glow glow-blue w-[520px] h-[520px] -top-40 -left-40" />
+        <div className="glow glow-gold w-[420px] h-[420px] top-1/4 -right-32" />
+        <div className="glow glow-blue w-[360px] h-[360px] -bottom-20 left-1/3" />
 
-        <div className="relative mx-auto max-w-6xl px-6 py-12 md:py-8 grid md:grid-cols-2 gap-12 items-center w-full">
+        <div className="relative mx-auto max-w-6xl px-6 pt-14 pb-24 md:pt-10 md:pb-16 grid md:grid-cols-2 gap-12 items-center w-full flex-1">
           <div className="text-center md:text-left">
-            <p className="hero-enter inline-flex items-center gap-2 bg-white/80 backdrop-blur text-brand text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-7 shadow-soft">
-              <span className="size-1.5 rounded-full bg-brand animate-pulse" />
+            <p className="hero-enter inline-flex items-center gap-2 bg-white/10 backdrop-blur text-gold text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-7">
+              <span className="size-1.5 rounded-full bg-gold animate-pulse" />
               Mobilna aplikacija
             </p>
             <h1
@@ -83,10 +91,10 @@ export default function Home() {
             >
               Tvoj unutrašnji
               <br />
-              <span className="text-brand">prostor</span>
+              <span className="text-gold">prostor</span>
             </h1>
             <p
-              className="hero-enter text-base md:text-lg text-ink/65 leading-relaxed mb-9 max-w-md mx-auto md:mx-0"
+              className="hero-enter text-base md:text-lg text-white/65 leading-relaxed mb-9 max-w-md mx-auto md:mx-0"
               style={{ animationDelay: "200ms" }}
             >
               INNERA je digitalni dnevnik raspoloženja, emocija i iskustava između
@@ -99,17 +107,17 @@ export default function Home() {
               style={{ animationDelay: "300ms" }}
             >
               <StoreBadges className="justify-center md:justify-start" />
-              <div className="mt-6 flex flex-wrap items-center justify-center md:justify-start gap-2 text-xs font-medium text-ink/55">
-                <span className="bg-white/70 backdrop-blur px-3 py-1.5 rounded-full">
+              <div className="mt-6 flex flex-wrap items-center justify-center md:justify-start gap-2 text-xs font-medium text-white/60">
+                <span className="bg-white/10 backdrop-blur px-3 py-1.5 rounded-full">
                   Uskoro dostupno
                 </span>
-                <span className="bg-white/70 backdrop-blur px-3 py-1.5 rounded-full">
+                <span className="bg-white/10 backdrop-blur px-3 py-1.5 rounded-full">
                   18+
                 </span>
-                <span className="bg-white/70 backdrop-blur px-3 py-1.5 rounded-full">
+                <span className="bg-white/10 backdrop-blur px-3 py-1.5 rounded-full">
                   Na poziv terapeuta
                 </span>
-                <span className="bg-white/70 backdrop-blur px-3 py-1.5 rounded-full">
+                <span className="bg-white/10 backdrop-blur px-3 py-1.5 rounded-full">
                   Srbija
                 </span>
               </div>
@@ -120,25 +128,27 @@ export default function Home() {
             className="hero-enter relative flex justify-center md:justify-end"
             style={{ animationDelay: "250ms" }}
           >
-            {/* halo behind the phone */}
-            <div className="absolute top-1/2 left-1/2 md:left-2/3 -translate-x-1/2 -translate-y-1/2 size-[340px] md:size-[420px] rounded-full bg-white/45 blur-2xl" />
+            <div className="absolute top-1/2 left-1/2 md:left-2/3 -translate-x-1/2 -translate-y-1/2 size-[340px] md:size-[420px] rounded-full bg-brand/20 blur-2xl" />
             <Image
-              src="/screens/home.png"
+              src="/screens/user-home.png"
               alt="Početni ekran INNERA aplikacije sa dnevnim izveštajem i sledećim terminom"
               width={490}
               height={944}
               priority
-              className="float-slow relative w-auto max-h-[46vh] md:max-h-[calc(100vh-10rem)]"
+              className="float-slow relative w-auto h-[48vh] md:h-[calc(100vh-11rem)] max-h-[820px]"
             />
           </div>
         </div>
+
+        {/* talas ka beloj sekciji */}
+        <Wave className="relative h-14 md:h-20 -mb-px" fill="#ffffff" />
       </section>
 
       {/* ============ FEATURES (bento) ============ */}
-      <section id="funkcije" className="relative scroll-mt-16 overflow-hidden">
-        <div className="mx-auto max-w-6xl px-6 py-24 md:py-28">
+      <section id="funkcije" className="relative scroll-mt-16 overflow-hidden bg-white">
+        <div className="mx-auto max-w-6xl px-6 py-20 md:py-24">
           <Reveal className="text-center mb-14">
-            <p className="inline-block text-brand text-xs font-bold uppercase tracking-widest bg-surface border border-sky-start/60 px-4 py-1.5 rounded-full mb-4">
+            <p className="inline-block text-blue text-xs font-bold uppercase tracking-widest bg-surface border border-[rgba(62,143,194,0.25)] px-4 py-1.5 rounded-full mb-4">
               Funkcije
             </p>
             <h2 className="text-3xl md:text-[2.6rem] font-black tracking-tight mb-4">
@@ -153,12 +163,10 @@ export default function Home() {
           <div className="grid md:grid-cols-3 gap-5">
             {/* big card: dnevnik */}
             <Reveal className="md:col-span-2">
-              <div className="sky-gradient relative overflow-hidden rounded-[2rem] p-8 md:p-10 h-full min-h-[300px] shadow-soft">
-                <div className="glow glow-white w-72 h-72 -top-20 -left-20" />
+              <div className="app-card relative overflow-hidden rounded-[2rem] p-8 md:p-10 h-full min-h-[300px] bg-surface">
+                <div className="glow glow-sky w-72 h-72 -top-20 -left-20" />
                 <div className="relative max-w-[55%]">
-                  <FeatureIcon>
-                    <path d="M4 5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5Zm10 13h2m-8-5h8m-8-4h5" />
-                  </FeatureIcon>
+                  <AnimatedIcon name="journal" className="size-12 text-navy mb-5" />
                   <h3 className="font-black text-2xl mb-3">Dnevnik raspoloženja</h3>
                   <p className="text-ink/65 leading-relaxed">
                     Dnevna ocena raspoloženja, kratka refleksivna pitanja i
@@ -166,35 +174,24 @@ export default function Home() {
                   </p>
                 </div>
                 <Image
-                  src="/screens/dnevnik.png"
+                  src="/screens/user-dnevnik.png"
                   alt="Dnevnik sa kalendarom i prethodnim unosima"
                   width={490}
                   height={944}
-                  className="hidden md:block absolute w-[290px] -right-4 top-10"
+                  className="hidden md:block absolute w-[290px] xl:w-[330px] -right-4 top-8"
                 />
               </div>
             </Reveal>
 
-            {/* AI */}
+            {/* AI — tamna kartica kao u aplikaciji */}
             <Reveal delay={100}>
-              <div className="bg-ink text-white relative overflow-hidden rounded-[2rem] p-8 h-full shadow-soft">
-                <div className="glow glow-brand w-56 h-56 -bottom-16 -right-16" />
+              <div className="bg-navy text-white relative overflow-hidden rounded-[2rem] p-8 h-full shadow-soft">
+                <div className="glow glow-blue w-56 h-56 -bottom-16 -right-16" />
                 <div className="relative">
-                  <span className="inline-flex items-center justify-center size-12 rounded-2xl bg-white/10 text-sky-start mb-5">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.8"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden
-                    >
-                      <path d="M12 3v3m0 12v3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1M3 12h3m12 0h3M5.6 18.4l2.1-2.1m8.6-8.6 2.1-2.1M12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6Z" />
-                    </svg>
-                  </span>
+                  <AnimatedIcon name="sparkle" className="size-12 text-gold mb-5" />
+                  <p className="text-gold text-xs font-bold uppercase tracking-widest mb-2">
+                    Pametna priprema
+                  </p>
                   <h3 className="font-black text-xl mb-3">AI priprema za seansu</h3>
                   <p className="text-white/65 text-sm leading-relaxed">
                     Terapeut jednim klikom dobija sažetak tvojih unosa: promene
@@ -205,30 +202,28 @@ export default function Home() {
             </Reveal>
 
             {/* three small cards */}
-            {[
-              {
-                title: "Povezanost sa terapeutom",
-                text: "Tvoj terapeut ima uvid u tvoje unose i bolje razume šta se dešava između seansi, kontinuitet umesto praznine.",
-                icon: (
-                  <path d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM2 20c0-3 2.7-5 6-5s6 2 6 5m2-5c2.6.3 6 1.9 6 5" />
-                ),
-              },
-              {
-                title: "Kalendar i podsetnici",
-                text: "Termini seansi u kalendaru, podsetnici 24 sata i 1 sat pre termina, i podsetnik za dnevni unos, po tvom izboru.",
-                icon: (
-                  <path d="M7 3v3m10-3v3M4 8h16M6 5h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm3 8h2v2H9v-2Z" />
-                ),
-              },
-              {
-                title: "Tromesečni pregled",
-                text: "Nakon oko 90 dana korišćenja dobijaš lični pregled tema, događaja i promena u svom iskustvu, tvoja priča kroz vreme.",
-                icon: <path d="M4 19V5m0 14h16M8 16v-5m4 5V8m4 8v-3" />,
-              },
-            ].map((f, i) => (
+            {(
+              [
+                {
+                  title: "Povezanost sa terapeutom",
+                  text: "Tvoj terapeut ima uvid u tvoje unose i bolje razume šta se dešava između seansi, kontinuitet umesto praznine.",
+                  icon: "users",
+                },
+                {
+                  title: "Kalendar i podsetnici",
+                  text: "Termini seansi u kalendaru, podsetnici 24 sata i 1 sat pre termina, i podsetnik za dnevni unos, po tvom izboru.",
+                  icon: "calendar",
+                },
+                {
+                  title: "Tromesečni pregled",
+                  text: "Nakon oko 90 dana korišćenja dobijaš lični pregled tema, događaja i promena u svom iskustvu, tvoja priča kroz vreme.",
+                  icon: "chart",
+                },
+              ] as { title: string; text: string; icon: AnimatedIconName }[]
+            ).map((f, i) => (
               <Reveal key={f.title} delay={i * 80}>
-                <div className="bg-surface border border-sky-start/50 rounded-[2rem] p-8 h-full shadow-soft hover:shadow-card hover:-translate-y-1 transition-all duration-300">
-                  <FeatureIcon>{f.icon}</FeatureIcon>
+                <div className="app-card rounded-[2rem] p-8 h-full hover:shadow-card hover:-translate-y-1 transition-all duration-300">
+                  <AnimatedIcon name={f.icon} className="size-12 text-navy mb-5" />
                   <h3 className="font-bold text-lg mb-2.5">{f.title}</h3>
                   <p className="text-sm text-muted leading-relaxed">{f.text}</p>
                 </div>
@@ -239,11 +234,10 @@ export default function Home() {
       </section>
 
       {/* ============ HOW IT WORKS (timeline) ============ */}
-      <section id="kako-radi" className="relative bg-surface scroll-mt-16 overflow-hidden">
-        <div className="glow glow-sky w-[400px] h-[400px] -top-40 right-0" />
-        <div className="relative mx-auto max-w-6xl px-6 py-24 md:py-28">
+      <section id="kako-radi" className="relative bg-white scroll-mt-16 overflow-hidden">
+        <div className="relative mx-auto max-w-6xl px-6 py-20 md:py-24">
           <Reveal className="text-center mb-16">
-            <p className="inline-block text-brand text-xs font-bold uppercase tracking-widest bg-white border border-sky-start/60 px-4 py-1.5 rounded-full mb-4">
+            <p className="inline-block text-blue text-xs font-bold uppercase tracking-widest bg-surface border border-[rgba(62,143,194,0.25)] px-4 py-1.5 rounded-full mb-4">
               Kako radi
             </p>
             <h2 className="text-3xl md:text-[2.6rem] font-black tracking-tight mb-4">
@@ -256,15 +250,14 @@ export default function Home() {
           </Reveal>
 
           <div className="relative grid md:grid-cols-3 gap-10 md:gap-6">
-            {/* connecting line (desktop) */}
             <div
               aria-hidden
-              className="hidden md:block absolute top-7 left-[16%] right-[16%] border-t-2 border-dashed border-brand/30"
+              className="hidden md:block absolute top-7 left-[16%] right-[16%] border-t-2 border-dashed border-blue/30"
             />
             {steps.map((s, i) => (
               <Reveal key={s.n} delay={i * 120} className="relative">
                 <div className="flex flex-col items-center text-center">
-                  <span className="relative z-10 inline-flex items-center justify-center size-14 rounded-full bg-brand text-white text-xl font-black mb-6 shadow-[0_10px_25px_rgba(62,143,194,0.4)] ring-8 ring-surface">
+                  <span className="relative z-10 inline-flex items-center justify-center size-14 rounded-full bg-navy text-gold text-xl font-black mb-6 shadow-[0_10px_25px_rgba(13,39,66,0.35)] ring-8 ring-white">
                     {s.n}
                   </span>
                   <h3 className="font-bold text-lg mb-2.5">{s.title}</h3>
@@ -278,63 +271,129 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ============ SCREENS ============ */}
-      <section className="mx-auto max-w-6xl px-6 py-24 md:py-28">
+      {/* ============ ZA TERAPEUTE (navy, novi ekrani) ============ */}
+      <section
+        id="za-terapeute"
+        className="relative bg-navy text-white scroll-mt-16 overflow-hidden"
+      >
+        <Wave className="relative h-12 md:h-16 -mt-px" fill="#ffffff" flip />
+        <div className="glow glow-blue w-[480px] h-[480px] -top-32 -right-32" />
+        <div className="glow glow-gold w-[320px] h-[320px] bottom-0 -left-24" />
+
+        <div className="relative mx-auto max-w-6xl px-6 py-20 md:py-24">
+          <Reveal className="text-center mb-14">
+            <p className="inline-block text-gold text-xs font-bold uppercase tracking-widest bg-white/10 px-4 py-1.5 rounded-full mb-4">
+              Za terapeute
+            </p>
+            <h2 className="text-3xl md:text-[2.6rem] font-black tracking-tight mb-4">
+              Dođi na seansu pripremljen
+            </h2>
+            <p className="text-white/60 max-w-xl mx-auto">
+              INNERA za terapeute je pregled prakse na jednom mestu: klijenti,
+              trendovi raspoloženja, AI sažeci i termini.
+            </p>
+          </Reveal>
+
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="grid sm:grid-cols-2 gap-5 order-2 md:order-1">
+              {therapistFeatures.map((f, i) => (
+                <Reveal key={f.title} delay={i * 80}>
+                  <div className="bg-white/[0.06] border border-white/10 rounded-[1.5rem] p-6 h-full backdrop-blur-sm hover:bg-white/[0.09] transition-colors">
+                    <AnimatedIcon name={f.icon} className="size-11 text-gold mb-4" />
+                    <h3 className="font-bold text-base mb-2">{f.title}</h3>
+                    <p className="text-sm text-white/55 leading-relaxed">{f.text}</p>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+
+            <Reveal delay={120} className="order-1 md:order-2">
+              <div className="relative flex justify-center gap-6">
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 size-[340px] rounded-full bg-brand/15 blur-3xl" />
+                <Image
+                  src="/screens/terapeut-home.png"
+                  alt="Početni ekran za terapeuta sa današnjim terminima i novim sažecima"
+                  width={490}
+                  height={944}
+                  className="relative w-[240px] xl:w-[260px] translate-y-4"
+                />
+                <Image
+                  src="/screens/terapeut-klijenti.png"
+                  alt="Profil klijenta sa trendom raspoloženja za poslednjih 7 dana"
+                  width={490}
+                  height={944}
+                  className="relative hidden sm:max-md:block xl:block w-[240px] xl:w-[260px] -translate-y-4"
+                />
+              </div>
+            </Reveal>
+          </div>
+        </div>
+        <Wave className="relative h-12 md:h-16 -mb-px" fill="#ffffff" />
+      </section>
+
+      {/* ============ ZA KLIJENTE (screens) ============ */}
+      <section
+        id="za-klijente"
+        className="mx-auto max-w-6xl px-6 py-20 md:py-24 scroll-mt-16"
+      >
         <Reveal className="text-center mb-14">
-          <p className="inline-block text-brand text-xs font-bold uppercase tracking-widest bg-surface border border-sky-start/60 px-4 py-1.5 rounded-full mb-4">
-            Aplikacija
+          <p className="inline-block text-blue text-xs font-bold uppercase tracking-widest bg-surface border border-[rgba(62,143,194,0.25)] px-4 py-1.5 rounded-full mb-4">
+            Za klijente
           </p>
           <h2 className="text-3xl md:text-[2.6rem] font-black tracking-tight mb-4">
-            Pogled u aplikaciju
+            Tvoj prostor u aplikaciji
           </h2>
           <p className="text-muted max-w-xl mx-auto">
-            Miran dizajn koji ne opterećuje, jer je ovo tvoj prostor za predah.
+            Dnevni unos, pregled nedelje i termini, sve na jednom mestu, u tvom
+            ritmu. Miran dizajn koji ne opterećuje, jer je ovo tvoj prostor za
+            predah.
           </p>
         </Reveal>
 
         <Reveal>
-          <div className="sky-gradient relative overflow-hidden rounded-[2.5rem] px-6 pt-14 pb-0 md:px-14 shadow-soft">
-            <div className="glow glow-white w-96 h-96 -top-24 left-1/2 -translate-x-1/2" />
-            <div className="relative flex flex-wrap items-end justify-center gap-8 md:gap-12">
-              {[
-                {
-                  src: "/screens/welcome.png",
-                  alt: "Ekran registracije aplikacije INNERA",
-                  cls: "w-[200px] md:w-[240px] translate-y-6 md:translate-y-10",
-                },
-                {
-                  src: "/screens/home.png",
-                  alt: "Početni ekran sa dnevnim izveštajem",
-                  cls: "w-[220px] md:w-[270px]",
-                },
-                {
-                  src: "/screens/termini.png",
-                  alt: "Pregled termina seansi u aplikaciji",
-                  cls: "w-[200px] md:w-[240px] translate-y-6 md:translate-y-10",
-                },
-              ].map((s) => (
-                <Image
-                  key={s.src}
-                  src={s.src}
-                  alt={s.alt}
-                  width={490}
-                  height={944}
-                  className={`${s.cls} transition-transform duration-300 hover:-translate-y-2`}
-                />
-              ))}
-            </div>
+          <div className="flex flex-wrap items-center justify-center gap-8 md:gap-12">
+            {[
+              {
+                src: "/screens/user-dnevni-unos.png",
+                alt: "Ekran dnevnog unosa sa izborom raspoloženja i emocija",
+                cls: "w-[220px] md:w-[280px] md:translate-y-6",
+              },
+              {
+                src: "/screens/user-dnevnik.png",
+                alt: "Dnevnik sa kalendarom i prethodnim unosima",
+                cls: "w-[240px] md:w-[320px]",
+              },
+              {
+                src: "/screens/user-termini.png",
+                alt: "Pregled termina seansi u aplikaciji",
+                cls: "w-[220px] md:w-[280px] md:translate-y-6",
+              },
+            ].map((s) => (
+              <Image
+                key={s.src}
+                src={s.src}
+                alt={s.alt}
+                width={490}
+                height={944}
+                className={`${s.cls} transition-transform duration-300 hover:-translate-y-2`}
+              />
+            ))}
           </div>
         </Reveal>
       </section>
 
       {/* ============ PRIVACY (dark) ============ */}
-      <section className="relative bg-ink text-white overflow-hidden">
-        <div className="glow glow-brand w-[500px] h-[500px] -top-40 -right-40" />
-        <div className="glow glow-brand w-[300px] h-[300px] -bottom-24 -left-24" />
-        <div className="relative mx-auto max-w-6xl px-6 py-24 md:py-28 grid md:grid-cols-2 gap-14 items-center">
+      <section
+        id="privatnost"
+        className="relative bg-navy text-white overflow-hidden scroll-mt-16"
+      >
+        <Wave className="relative h-12 md:h-16 -mt-px" fill="#ffffff" flip />
+        <div className="glow glow-blue w-[500px] h-[500px] -top-40 -right-40" />
+        <div className="glow glow-gold w-[300px] h-[300px] -bottom-24 -left-24" />
+        <div className="relative mx-auto max-w-6xl px-6 py-14 md:py-16 grid md:grid-cols-2 gap-14 items-center">
           <div>
             <Reveal>
-              <p className="inline-block text-sky-start text-xs font-bold uppercase tracking-widest bg-white/10 px-4 py-1.5 rounded-full mb-5">
+              <p className="inline-block text-gold text-xs font-bold uppercase tracking-widest bg-white/10 px-4 py-1.5 rounded-full mb-5">
                 Privatnost
               </p>
               <h2 className="text-3xl md:text-[2.6rem] font-black tracking-tight mb-5">
@@ -354,7 +413,7 @@ export default function Home() {
               ].map((item, i) => (
                 <Reveal key={item} delay={i * 80}>
                   <li className="flex items-center gap-3.5">
-                    <span className="inline-flex items-center justify-center size-7 rounded-full bg-brand/25 text-sky-start shrink-0">
+                    <span className="inline-flex items-center justify-center size-7 rounded-full bg-gold/20 text-gold shrink-0">
                       <svg
                         width="14"
                         height="14"
@@ -378,7 +437,7 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row gap-3">
                 <Link
                   href="/politika-privatnosti"
-                  className="bg-brand hover:bg-brand-deep text-white text-center font-bold px-7 py-3.5 rounded-2xl transition-colors"
+                  className="bg-gold hover:bg-[#c99a48] text-navy text-center font-bold px-7 py-3.5 rounded-2xl transition-colors"
                 >
                   Politika privatnosti
                 </Link>
@@ -394,43 +453,44 @@ export default function Home() {
 
           <Reveal delay={150} className="hidden md:flex justify-center">
             <div className="relative">
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 size-[360px] rounded-full bg-brand/20 blur-3xl" />
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 size-[360px] rounded-full bg-brand/15 blur-3xl" />
               <Image
-                src="/screens/welcome.png"
-                alt="Ekran registracije aplikacije INNERA"
+                src="/screens/user-obavestenja.png"
+                alt="Ekran obaveštenja u aplikaciji INNERA sa porukom Sve je mirno"
                 width={490}
                 height={944}
-                className="relative w-[290px]"
+                className="relative w-[330px]"
               />
             </div>
           </Reveal>
         </div>
+        <Wave className="relative h-12 md:h-16 -mb-px" fill="#ffffff" />
       </section>
 
       {/* ============ CTA ============ */}
-      <section className="mx-auto max-w-6xl px-6 py-24 md:py-28">
+      <section className="bg-white">
         <Reveal>
-          <div className="sky-gradient relative overflow-hidden rounded-[2.5rem] px-6 py-16 md:py-20 text-center shadow-soft">
-            <div className="glow glow-white w-80 h-80 -top-24 -left-20" />
-            <div className="glow glow-brand w-72 h-72 -bottom-24 -right-16" />
-            <div className="relative">
-              <span className="inline-block bg-white rounded-full p-2.5 shadow-soft mb-6">
-                <Image src="/logo-cloud.svg" alt="" width={56} height={56} />
-              </span>
-              <h2 className="text-3xl md:text-[2.6rem] font-black tracking-tight mb-4">
-                Spremni kad i ti
-              </h2>
-              <p className="text-ink/65 max-w-md mx-auto mb-9">
-                INNERA uskoro stiže na App Store i Google Play. Pristup dobijaš na
-                poziv svog terapeuta.
-              </p>
-              <StoreBadges className="justify-center" />
-              <p className="mt-7 text-xs text-ink/45 max-w-md mx-auto">
-                INNERA ne pruža psihoterapiju i nije hitna služba. Aplikacija je
-                podrška kontinuitetu između seansi i ne zamenjuje stručni rad
-                terapeuta.
-              </p>
-            </div>
+          <div className="mx-auto max-w-6xl px-6 py-16 md:py-20 text-center">
+            <Image
+              src="/logo-mark.png"
+              alt=""
+              width={410}
+              height={520}
+              className="inline-block h-16 w-auto mb-6"
+            />
+            <h2 className="text-3xl md:text-[2.6rem] font-black tracking-tight mb-4">
+              Spremni kad i ti
+            </h2>
+            <p className="text-ink/65 max-w-md mx-auto mb-9">
+              INNERA uskoro stiže na App Store i Google Play. Pristup dobijaš na
+              poziv svog terapeuta.
+            </p>
+            <StoreBadges className="justify-center" />
+            <p className="mt-7 text-xs text-ink/45 max-w-md mx-auto">
+              INNERA ne pruža psihoterapiju i nije hitna služba. Aplikacija je
+              podrška kontinuitetu između seansi i ne zamenjuje stručni rad
+              terapeuta.
+            </p>
           </div>
         </Reveal>
       </section>
