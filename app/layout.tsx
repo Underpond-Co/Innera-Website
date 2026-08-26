@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s | INNERA",
   },
   description:
-    "INNERA je mobilna aplikacija za vođenje strukturiranog dnevnika raspoloženja i emocija između terapijskih seansi, povezana sa tvojim terapeutom.",
+    "INNERA je privatni digitalni dnevnik raspoloženja, emocija i iskustava. Prati promene kroz vreme i, kada želiš, poveži svoj dnevnik sa stručnjakom.",
   keywords: [
     "INNERA",
     "dnevnik raspoloženja",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "INNERA - Tvoj unutrašnji prostor",
     description:
-      "Strukturirani dnevnik raspoloženja i emocija između terapijskih seansi, povezan sa tvojim terapeutom.",
+      "Privatni dnevnik raspoloženja, emocija i iskustava. Prati promene kroz vreme i poveži se sa stručnjakom kada želiš.",
     url: "https://innera-app.com",
     siteName: "INNERA",
     locale: "sr_RS",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "INNERA - Tvoj unutrašnji prostor",
     description:
-      "Strukturirani dnevnik raspoloženja i emocija između terapijskih seansi, povezan sa tvojim terapeutom.",
+      "Privatni dnevnik raspoloženja, emocija i iskustava. Prati promene kroz vreme i poveži se sa stručnjakom kada želiš.",
     images: ["/og.png"],
   },
 };
@@ -67,7 +67,7 @@ const jsonLd = {
   "@type": "MobileApplication",
   name: "INNERA",
   description:
-    "Strukturirani dnevnik raspoloženja i emocija između terapijskih seansi, povezan sa tvojim terapeutom.",
+    "Privatni dnevnik raspoloženja, emocija i iskustava. Prati promene kroz vreme i poveži se sa stručnjakom kada želiš.",
   operatingSystem: "iOS, Android",
   applicationCategory: "HealthApplication",
   inLanguage: "sr",

@@ -8,7 +8,8 @@ export type AnimatedIconName =
   | "sparkle"
   | "users"
   | "calendar"
-  | "chart";
+  | "chart"
+  | "shield";
 
 const strokeProps = {
   fill: "none",
@@ -69,6 +70,17 @@ export default function AnimatedIcon({
           <path d="M7 3v3m10-3v3M4 8.5h16M6 5h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z" />
           <path
             d="m9 14.5 2 2 4-4.5"
+            pathLength={1}
+            className="icon-check"
+          />
+        </>
+      )}
+
+      {name === "shield" && (
+        <>
+          <path d="M12 2.8 5 5.6v5.2c0 4.6 2.9 8.2 7 10.4 4.1-2.2 7-5.8 7-10.4V5.6L12 2.8Z" />
+          <path
+            d="m8.8 11.8 2.3 2.3 4.3-4.8"
             pathLength={1}
             className="icon-check"
           />

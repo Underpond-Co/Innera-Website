@@ -7,8 +7,8 @@ import { useEffect, useState } from "react";
 const links = [
   { href: "/#funkcije", label: "Funkcije", anchor: true },
   { href: "/#kako-radi", label: "Kako radi", anchor: true },
-  { href: "/#za-terapeute", label: "Za terapeute", anchor: true },
-  { href: "/#za-klijente", label: "Za klijente", anchor: true },
+  { href: "/#za-strucnjake", label: "Za stručnjake", anchor: true },
+  { href: "/#za-korisnike", label: "Za korisnike", anchor: true },
   { href: "/#privatnost", label: "Privatnost", anchor: true },
 ];
 

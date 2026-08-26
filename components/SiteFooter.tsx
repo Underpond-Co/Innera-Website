@@ -21,8 +21,8 @@ export default function SiteFooter() {
             <span className="text-xl font-black tracking-wide text-white">INNERA</span>
           </div>
           <p className="text-sm leading-relaxed">
-            Tvoj unutrašnji prostor. Strukturirani dnevnik raspoloženja i emocija
-            između terapijskih seansi.
+            Tvoj unutrašnji prostor. Privatni dnevnik raspoloženja, emocija i
+            iskustava.
           </p>
         </div>
 

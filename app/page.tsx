@@ -28,18 +28,18 @@ function StoreBadges({ className = "" }: { className?: string }) {
 const steps = [
   {
     n: "1",
-    title: "Terapeut te pozove",
-    text: "Pristup aplikaciji dobijaš putem pozivnog linka od svog terapeuta, uz odobrenje INNERA administratora.",
+    title: "Dobiješ poziv stručnjaka",
+    text: "Pristup aplikaciji dobijaš putem pozivnog linka od stručnjaka, uz odobrenje INNERA administratora.",
   },
   {
     n: "2",
     title: "Napraviš svoj prostor",
-    text: "Registracija traje manje od minuta. Potvrdiš imejl, prihvatiš uslove i tvoj prostor je spreman.",
+    text: "Potvrdiš imejl, prihvatiš uslove i tvoj prostor je spreman.",
   },
   {
     n: "3",
-    title: "Vodiš dnevnik između seansi",
-    text: "Beležiš raspoloženje i iskustva, a terapeut dolazi na seansu pripremljen, uz AI sažetak tvojih unosa.",
+    title: "Vodiš svoj dnevnik",
+    text: "Beležiš raspoloženje, emocije i iskustva i pratiš svoje unose kroz vreme.",
   },
 ];
 
@@ -59,9 +59,9 @@ const therapistFeatures: {
     icon: "chart",
   },
   {
-    title: "AI sažeci pre seanse",
-    text: "Umesto čitanja svih unosa, dobijaš sažetak nedelje: teme koje se ponavljaju i predloge za razgovor.",
-    icon: "sparkle",
+    title: "Uvid u dnevnik klijenta",
+    text: "Pregledaj unose koje je klijent zabeležio između susreta i bolje isprati teme i iskustva koja su mu bila važna.",
+    icon: "journal",
   },
   {
     title: "Termini i podsetnici",
@@ -97,9 +97,10 @@ export default function Home() {
               className="hero-enter text-base md:text-lg text-white/65 leading-relaxed mb-9 max-w-md mx-auto md:mx-0"
               style={{ animationDelay: "200ms" }}
             >
-              INNERA je digitalni dnevnik raspoloženja, emocija i iskustava između
-              terapijskih seansi, povezan sa tvojim terapeutom, privatan za sve
-              ostale.
+              INNERA je privatni digitalni dnevnik za beleženje raspoloženja,
+              emocija i iskustava. Pomaže ti da bolje razumeš sebe, pratiš
+              promene kroz vreme i, kada želiš, povežeš svoj dnevnik sa
+              stručnjakom.
             </p>
             <div
               id="preuzmi"
@@ -115,12 +116,12 @@ export default function Home() {
                   18+
                 </span>
                 <span className="bg-white/10 backdrop-blur px-3 py-1.5 rounded-full">
-                  Na poziv terapeuta
-                </span>
-                <span className="bg-white/10 backdrop-blur px-3 py-1.5 rounded-full">
                   Srbija
                 </span>
               </div>
+              <p className="mt-3 text-[11px] text-white/45 text-center md:text-left">
+                Tokom testnog perioda pristup aplikaciji je na poziv stručnjaka.
+              </p>
             </div>
           </div>
 
@@ -152,11 +153,11 @@ export default function Home() {
               Funkcije
             </p>
             <h2 className="text-3xl md:text-[2.6rem] font-black tracking-tight mb-4">
-              Sve što ti treba između seansi
+              Beleži, prati i poveži se kada želiš
             </h2>
             <p className="text-muted max-w-xl mx-auto">
-              Jednostavan, miran prostor za tvoje misli i most ka terapeutu koji te
-              prati.
+              Jednostavan i privatan prostor za beleženje onoga što osećaš,
+              doživljavaš i želiš da pratiš kroz vreme.
             </p>
           </Reveal>
 
@@ -167,10 +168,10 @@ export default function Home() {
                 <div className="glow glow-sky w-72 h-72 -top-20 -left-20" />
                 <div className="relative max-w-[55%]">
                   <AnimatedIcon name="journal" className="size-12 text-navy mb-5" />
-                  <h3 className="font-black text-2xl mb-3">Dnevnik raspoloženja</h3>
+                  <h3 className="font-black text-2xl mb-3">Dnevnik</h3>
                   <p className="text-ink/65 leading-relaxed">
-                    Dnevna ocena raspoloženja, kratka refleksivna pitanja i
-                    slobodan unos, sve na jednom mestu, strukturirano kroz vreme.
+                    Beleži svoje raspoloženje, emocije i iskustva na jednom
+                    mestu, dan po dan.
                   </p>
                 </div>
                 <Image
@@ -183,19 +184,21 @@ export default function Home() {
               </div>
             </Reveal>
 
-            {/* AI — tamna kartica kao u aplikaciji */}
+            {/* Praćenje kroz vreme — tamna kartica kao u aplikaciji */}
             <Reveal delay={100}>
               <div className="bg-navy text-white relative overflow-hidden rounded-[2rem] p-8 h-full shadow-soft">
                 <div className="glow glow-blue w-56 h-56 -bottom-16 -right-16" />
                 <div className="relative">
-                  <AnimatedIcon name="sparkle" className="size-12 text-gold mb-5" />
+                  <AnimatedIcon name="chart" className="size-12 text-gold mb-5" />
                   <p className="text-gold text-xs font-bold uppercase tracking-widest mb-2">
-                    Pametna priprema
+                    Tvoja priča
                   </p>
-                  <h3 className="font-black text-xl mb-3">AI priprema za seansu</h3>
+                  <h3 className="font-black text-xl mb-3">
+                    Prati promene kroz vreme
+                  </h3>
                   <p className="text-white/65 text-sm leading-relaxed">
-                    Terapeut jednim klikom dobija sažetak tvojih unosa: promene
-                    raspoloženja, ponavljajuće teme i predloge za razgovor.
+                    Pregledaj svoje prethodne unose i lakše se vrati na periode,
+                    raspoloženja i iskustva koja si zabeležio.
                   </p>
                 </div>
               </div>
@@ -205,8 +208,8 @@ export default function Home() {
             {(
               [
                 {
-                  title: "Povezanost sa terapeutom",
-                  text: "Tvoj terapeut ima uvid u tvoje unose i bolje razume šta se dešava između seansi, kontinuitet umesto praznine.",
+                  title: "Povezivanje sa stručnjakom",
+                  text: "Kada želiš, možeš da se povežeš sa stručnjakom i odabereš šta iz svog dnevnika želiš da podeliš.",
                   icon: "users",
                 },
                 {
@@ -215,9 +218,9 @@ export default function Home() {
                   icon: "calendar",
                 },
                 {
-                  title: "Tromesečni pregled",
-                  text: "Nakon oko 90 dana korišćenja dobijaš lični pregled tema, događaja i promena u svom iskustvu, tvoja priča kroz vreme.",
-                  icon: "chart",
+                  title: "Privatnost i kontrola",
+                  text: "Tvoj dnevnik nije javan. Ti biraš šta ostaje samo tvoje, a šta želiš da podeliš sa povezanim stručnjakom.",
+                  icon: "shield",
                 },
               ] as { title: string; text: string; icon: AnimatedIconName }[]
             ).map((f, i) => (
@@ -241,11 +244,11 @@ export default function Home() {
               Kako radi
             </p>
             <h2 className="text-3xl md:text-[2.6rem] font-black tracking-tight mb-4">
-              Tri koraka do kontinuiteta
+              Kako INNERA radi tokom testnog perioda
             </h2>
             <p className="text-muted max-w-xl mx-auto">
               INNERA je kontrolisan i besplatan program: koristi se isključivo uz
-              terapeuta koji te je pozvao.
+              stručnjaka koji te je pozvao.
             </p>
           </Reveal>
 
@@ -271,9 +274,9 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ============ ZA TERAPEUTE (navy, novi ekrani) ============ */}
+      {/* ============ ZA STRUČNJAKE (navy, novi ekrani) ============ */}
       <section
-        id="za-terapeute"
+        id="za-strucnjake"
         className="relative bg-navy text-white scroll-mt-16 overflow-hidden"
       >
         <Wave className="relative h-12 md:h-16 -mt-px" fill="#ffffff" flip />
@@ -283,14 +286,15 @@ export default function Home() {
         <div className="relative mx-auto max-w-6xl px-6 py-20 md:py-24">
           <Reveal className="text-center mb-14">
             <p className="inline-block text-gold text-xs font-bold uppercase tracking-widest bg-white/10 px-4 py-1.5 rounded-full mb-4">
-              Za terapeute
+              Za stručnjake
             </p>
             <h2 className="text-3xl md:text-[2.6rem] font-black tracking-tight mb-4">
               Dođi na seansu pripremljen
             </h2>
             <p className="text-white/60 max-w-xl mx-auto">
-              INNERA za terapeute je pregled prakse na jednom mestu: klijenti,
-              trendovi raspoloženja, AI sažeci i termini.
+              INNERA stručnjaku omogućava da na jednom mestu prati povezane
+              klijente, njihove unose i promene raspoloženja, kao i zakazane
+              termine.
             </p>
           </Reveal>
 
@@ -311,18 +315,18 @@ export default function Home() {
               <div className="relative flex justify-center gap-6">
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 size-[340px] rounded-full bg-brand/15 blur-3xl" />
                 <Image
-                  src="/screens/terapeut-home.png"
-                  alt="Početni ekran za terapeuta sa današnjim terminima i novim sažecima"
-                  width={490}
-                  height={944}
-                  className="relative w-[240px] xl:w-[260px] translate-y-4"
-                />
-                <Image
                   src="/screens/terapeut-klijenti.png"
                   alt="Profil klijenta sa trendom raspoloženja za poslednjih 7 dana"
                   width={490}
                   height={944}
-                  className="relative hidden sm:max-md:block xl:block w-[240px] xl:w-[260px] -translate-y-4"
+                  className="relative w-[260px] xl:w-[280px]"
+                />
+                <Image
+                  src="/screens/terapeut-termini.png"
+                  alt="Pregled zakazanih termina za stručnjaka"
+                  width={490}
+                  height={944}
+                  className="relative hidden sm:max-md:block xl:block w-[260px] xl:w-[280px] translate-y-4"
                 />
               </div>
             </Reveal>
@@ -331,22 +335,23 @@ export default function Home() {
         <Wave className="relative h-12 md:h-16 -mb-px" fill="#ffffff" />
       </section>
 
-      {/* ============ ZA KLIJENTE (screens) ============ */}
+      {/* ============ ZA KORISNIKE (screens) ============ */}
       <section
-        id="za-klijente"
+        id="za-korisnike"
         className="mx-auto max-w-6xl px-6 py-20 md:py-24 scroll-mt-16"
       >
         <Reveal className="text-center mb-14">
           <p className="inline-block text-blue text-xs font-bold uppercase tracking-widest bg-surface border border-[rgba(62,143,194,0.25)] px-4 py-1.5 rounded-full mb-4">
-            Za klijente
+            Za korisnike
           </p>
           <h2 className="text-3xl md:text-[2.6rem] font-black tracking-tight mb-4">
             Tvoj prostor u aplikaciji
           </h2>
           <p className="text-muted max-w-xl mx-auto">
-            Dnevni unos, pregled nedelje i termini, sve na jednom mestu, u tvom
-            ritmu. Miran dizajn koji ne opterećuje, jer je ovo tvoj prostor za
-            predah.
+            Beleži kako se osećaš, prati svoje unose kroz vreme i na jednom mestu
+            imaj pregled svega što ti je važno. Jednostavan i miran prostor
+            napravljen tako da fokus ostane na tebi i onome što želiš da
+            zabeležiš.
           </p>
         </Reveal>
 
@@ -401,14 +406,14 @@ export default function Home() {
               </h2>
               <p className="text-white/60 leading-relaxed mb-9 max-w-md">
                 Sadržaj dnevnika nije javan, ne deli se sa oglašivačima i ne
-                prodaje se. Vidljiv je samo tebi i tvom povezanom terapeutu.
+                prodaje se. Vidljiv je samo tebi i tvom povezanom stručnjaku.
               </p>
             </Reveal>
             <ul className="space-y-4 mb-10">
               {[
                 "Šifrovani podaci u prenosu i mirovanju",
                 "Bez oglašivača i bez prodaje podataka",
-                "Pristup ima samo tvoj povezani terapeut",
+                "Pristup ima samo tvoj povezani stručnjak",
                 "Nalog i podatke brišeš kad god poželiš",
               ].map((item, i) => (
                 <Reveal key={item} delay={i * 80}>
@@ -482,14 +487,13 @@ export default function Home() {
               Spremni kad i ti
             </h2>
             <p className="text-ink/65 max-w-md mx-auto mb-9">
-              INNERA uskoro stiže na App Store i Google Play. Pristup dobijaš na
-              poziv svog terapeuta.
+              INNERA uskoro stiže na App Store i Google Play. Tokom testnog
+              perioda pristup dobijaš na poziv stručnjaka.
             </p>
             <StoreBadges className="justify-center" />
             <p className="mt-7 text-xs text-ink/45 max-w-md mx-auto">
               INNERA ne pruža psihoterapiju i nije hitna služba. Aplikacija je
-              podrška kontinuitetu između seansi i ne zamenjuje stručni rad
-              terapeuta.
+              podrška u praćenju sebe i ne zamenjuje rad stručnjaka.
             </p>
           </div>
         </Reveal>
