@@ -4,582 +4,676 @@ import LegalShell from "@/components/LegalShell";
 export const metadata: Metadata = {
   title: "Politika privatnosti",
   description:
-    "Politika privatnosti INNERA mobilne aplikacije i internet stranice.",
+    "Politika privatnosti aplikacije Innera — koje podatke prikupljamo, kako ih koristimo i štitimo.",
 };
 
-// Žuto označena polja iz radnog nacrta prikazana su kao <mark> dok se ne popune.
 export default function PolitikaPrivatnosti() {
   return (
     <LegalShell
       title="Politika privatnosti"
-      subtitle="INNERA mobilna aplikacija i internet stranica · Datum početka primene: [biće objavljen pre početka primene]"
+      subtitle="Aplikacija Innera · Datum stupanja na snagu: 10.08.2026."
     >
-      <h2 id="o-politici">1. O ovoj Politici</h2>
+      <h2 id="uvod">1. Uvod</h2>
+      <p>Dobrodošli u aplikaciju „Innera“.</p>
       <p>
-        Ova Politika privatnosti objašnjava kako se u okviru mobilne
-        aplikacije INNERA i prateće internet stranice prikupljaju, koriste, čuvaju,
-        štite i dele podaci o ličnosti korisnika i odobrenih stručnjaka.
+        Vaša privatnost i zaštita ličnih podataka predstavljaju jedan od naših
+        prioriteta. Ova Politika privatnosti objašnjava koje podatke prikupljamo,
+        kako ih koristimo, kako ih štitimo i koja prava imate u vezi sa njihovom
+        obradom.
       </p>
       <p>
-        INNERA je digitalni alat koji punoletnom korisniku omogućava da vodi
-        strukturirani dnevnik raspoloženja, emocija i iskustava između terapijskih
-        seansi. Korisnik pristupa aplikaciji samo na poziv odobrenog
-        terapeuta i nakon administratorskog odobrenja. Svi dnevnički unosi
-        dostupni su povezanom terapeutu.
+        Aplikacija Innera je digitalna platforma namenjena ličnom razvoju
+        korisnika. Aplikacija sadrži programe, vežbe i pitanja koja su kreirana
+        od strane verifikovanih stručnjaka iz oblasti ličnog razvoja i srodnih
+        disciplina.
       </p>
-      <div className="callout">
-        <p>
-          <strong>POSEBNO VAŽNO:</strong> Dnevnički unosi mogu sadržati podatke o
-          mentalnom i emocionalnom stanju i druge posebno osetljive podatke.
-          Korisnik pri registraciji daje izričit pristanak na njihovu obradu na
-          način opisan u ovoj Politici. Bez tog pristanka osnovne funkcije aplikacije ne
-          mogu biti pružene.
-        </p>
-      </div>
+      <p>
+        Sadržaj aplikacije kreiraju i uređuju verifikovani stručnjaci iz
+        relevantnih oblasti, čije se kvalifikacije i stručnost proveravaju prema
+        kriterijumima definisanim od strane vlasnika aplikacije.
+      </p>
+      <p>
+        Vlasnik aplikacije sprovodi postupak verifikacije stručnjaka radi
+        potvrde njihovih kvalifikacija, iskustva ili drugih relevantnih
+        kriterijuma. Verifikacija ne predstavlja garanciju ishoda rada
+        stručnjaka niti predstavlja preuzimanje odgovornosti za individualne
+        profesionalne stavove stručnjaka.
+      </p>
+      <p>
+        U određenim funkcionalnostima aplikacija može koristiti tehnologiju
+        veštačke inteligencije isključivo kao pomoćni alat za obradu, sažimanje
+        i strukturiranje korisničkih odgovora pre prosleđivanja sadržaja
+        stručnjaku. Veštačka inteligencija ne pruža stručne odgovore, ne donosi
+        zaključke, ne vrši procene i ne zamenjuje rad verifikovanog stručnjaka.
+      </p>
+      <p>
+        Aplikacija ne omogućava komunikaciju putem četa, niti korisnici mogu
+        postavljati pitanja stručnjacima ili veštačkoj inteligenciji. Sav
+        sadržaj dostupan u aplikaciji pripremljen je unapred i namenjen je
+        isključivo edukaciji, razvoju ličnih veština i samorefleksiji.
+      </p>
+      <p>
+        Korišćenjem aplikacije potvrđujete da ste upoznati sa ovom Politikom
+        privatnosti i da prihvatate način obrade podataka opisan u ovom
+        dokumentu.
+      </p>
 
-      <h2 id="rukovalac">2. Ko je rukovalac podacima</h2>
-      <p>Rukovalac podacima za obradu koju određuje platforma INNERA je:</p>
+      <h2 id="podaci">2. Koje podatke prikupljamo</h2>
+      <p>
+        U zavisnosti od načina korišćenja aplikacije možemo prikupljati sledeće
+        podatke:
+      </p>
       <ul>
-        <li>Marko Srdanović, fizičko lice</li>
-        <li>Adresa: Pavla Orlovića b.b., 15350 Bogatić, Republika Srbija</li>
-        <li>
-          Imejl za privatnost i zahteve korisnika:{" "}
-          <a href="mailto:app.innera@gmail.com">app.innera@gmail.com</a>
-        </li>
-        <li>
-          Imejl podrške: <a href="mailto:app.innera@gmail.com">app.innera@gmail.com</a>
-        </li>
-        <li>
-          Telefon podrške: <a href="tel:+381611652803">+381 61 1652803</a>
-        </li>
-        <li>
-          Internet stranica: <a href="https://innera-app.com">https://innera-app.com</a>
-        </li>
+        <li>ime i prezime (ukoliko ih korisnik unese);</li>
+        <li>korisničko ime;</li>
+        <li>e-mail adresu;</li>
+        <li>šifrovanu lozinku;</li>
+        <li>datum registracije;</li>
+        <li>podatke o pretplati ili kupljenim sadržajima (ukoliko postoje).</li>
       </ul>
-      <p>
-        Izrazi „INNERA“, „mi“, „nas“ i „naš“ u ovoj Politici odnose se na gore
-        navedenog rukovaoca.
-      </p>
-
-      <h2 id="namena">3. Kome je aplikacija namenjena</h2>
+      <p>Takođe možemo čuvati:</p>
       <ul>
-        <li>Isključivo punoletnim licima (18+) koja se nalaze u Republici Srbiji.</li>
-        <li>
-          Korisniku koga je pozvao odobreni terapeut i čiji je nalog odobrio
-          administrator INNERA.
-        </li>
-        <li>
-          Terapeutu/stručnjaku kome je pristup lično ponuđen i odobren od strane
-          administratora.
-        </li>
+        <li>odgovore koje korisnik unosi u okviru programa;</li>
+        <li>lične beleške;</li>
+        <li>ciljeve koje korisnik postavlja;</li>
+        <li>evidenciju napretka;</li>
+        <li>istoriju korišćenja programa.</li>
       </ul>
-      <p>
-        Aplikacija može biti vidljiva u prodavnicama aplikacija i van Srbije i može
-        imati srpski, engleski i ruski interfejs, ali se trenutno pristup
-        odobrava samo korisnicima u Srbiji. Korisnicima mlađim od 18 godina pristup
-        aplikaciji nije dozvoljen.
-      </p>
-
-      <h2 id="podaci">4. Koje podatke prikupljamo</h2>
-      <h3>4.1. Podaci o nalogu običnog korisnika</h3>
+      <p>U tehničke svrhe možemo prikupljati:</p>
       <ul>
-        <li>ime i prezime;</li>
-        <li>datum rođenja, radi provere punoletstva;</li>
-        <li>imejl adresa;</li>
-        <li>
-          pol: Muški, Ženski, Ne želim da se izjasnim ili Drugo, uz opcioni
-          slobodan unos;
-        </li>
-        <li>
-          status verifikacije imejla, datum kreiranja naloga i administratorsko
-          odobrenje;
-        </li>
-        <li>podaci o prijavama, promeni/resetovanju lozinke i aktivnim sesijama.</li>
+        <li>model uređaja;</li>
+        <li>verziju operativnog sistema;</li>
+        <li>verziju aplikacije;</li>
+        <li>jedinstveni identifikator uređaja;</li>
+        <li>IP adresu;</li>
+        <li>informacije o greškama u radu aplikacije.</li>
       </ul>
-      <p>
-        Ne prikupljamo profilnu fotografiju, broj telefona, preciznu
-        lokaciju, audio-snimke niti dokumente običnog korisnika.
-      </p>
 
-      <h3>4.2. Dnevnički i emocionalni podaci</h3>
-      <ul>
-        <li>dnevna ocena raspoloženja;</li>
-        <li>odgovori na kratka refleksivna pitanja;</li>
-        <li>podaci o socijalnim odnosima, telu, navikama i svakodnevnom funkcionisanju;</li>
-        <li>slobodni tekstualni dnevnički unos;</li>
-        <li>datum i vreme unosa;</li>
-        <li>automatski tromesečni lični sažetak nakon približno 90 dana korišćenja.</li>
-      </ul>
+      <h3>2.1. Pravni osnov obrade podataka</h3>
       <p>
-        Svi navedeni unosi vidljivi su povezanom terapeutu. Ne postoji
-        opcija „Samo za mene“. INNERA nije društvena mreža: ovi podaci nisu javni i
-        nisu vidljivi drugim korisnicima.
+        Lične podatke obrađujemo na osnovu jednog ili više sledećih pravnih
+        osnova:
       </p>
-
-      <h3>4.3. Podaci o terapeutu/stručnjaku</h3>
       <ul>
-        <li>ime i prezime;</li>
-        <li>imejl i podaci za pristup nalogu;</li>
-        <li>status administratorskog odobrenja;</li>
-        <li>lista povezanih klijenata;</li>
-        <li>termini uneseni u kalendar;</li>
+        <li>saglasnosti korisnika, kada je ona potrebna;</li>
         <li>
-          beleške o seansama i stručne AI pripreme koje su vidljive samo tom
-          terapeutu.
+          izvršenja ugovora, odnosno pružanja usluge korišćenja aplikacije;
         </li>
-      </ul>
-      <p>
-        Ne sprovodimo digitalnu verifikaciju diploma i sertifikata i ne
-        čuvamo kopije tih dokumenata. Terapeuti se uključuju kroz neposredan
-        kontakt i lično odobrenje administratora.
-      </p>
-
-      <h3>4.4. Tehnički podaci</h3>
-      <ul>
-        <li>IP adresa i osnovni podaci o uređaju i operativnom sistemu;</li>
+        <li>ispunjavanja zakonskih obaveza;</li>
         <li>
-          verzija aplikacije, datum i vreme korišćenja, prijave i bezbednosni
-          događaji;
-        </li>
-        <li>podaci o padovima aplikacije, performansama i korišćenju funkcija;</li>
-        <li>evidencija prihvatanja pravnih dokumenata i izričitog pristanka;</li>
-        <li>
-          evidencija izuzetnog administrativnog ili tehničkog pristupa osetljivim
-          podacima.
-        </li>
-      </ul>
-      <p>
-        Analitika i tehnički logovi ne smeju sadržati tekst dnevnika, beleške
-        terapeuta niti tekst AI sažetaka, osim kada korisnik ili terapeut prijavi
-        konkretan problem i ograničeni pristup sadržaju je neophodan za njegovo
-        rešavanje.
-      </p>
-
-      <h3>4.5. Podaci sa internet stranice i podrške</h3>
-      <ul>
-        <li>ime, imejl i sadržaj poruke poslati putem kontakt-forme ili imejla;</li>
-        <li>broj telefona ako korisnik dobrovoljno kontaktira podršku telefonom;</li>
-        <li>tehnički podaci i kolačići potrebni za rad sajta;</li>
-        <li>
-          analitički kolačići, samo nakon odgovarajućeg izbora korisnika, ako budu
-          uvedeni.
+          legitimnog interesa, kada je to u skladu sa važećim propisima i ne
+          narušava prava i slobode korisnika.
         </li>
       </ul>
 
-      <h2 id="izvori">5. Odakle dobijamo podatke</h2>
-      <ul>
-        <li>
-          neposredno od korisnika prilikom registracije, korišćenja dnevnika,
-          kalendara, podrške i davanja saglasnosti;
-        </li>
-        <li>
-          od terapeuta kada pozove korisnika, unese termin, otkaže termin, pokrene
-          „Pripremu za seansu“ ili napiše belešku;
-        </li>
-        <li>
-          automatski sa uređaja i sistema u meri potrebnoj za bezbednost, rad
-          aplikacije i analitiku;
-        </li>
-        <li>
-          od pružalaca hostinga, imejla, push notifikacija, AI i tehničke
-          analitike, u meri u kojoj obrađuju podatke po našem nalogu.
-        </li>
-      </ul>
+      <h3>2.2. Podaci o rukovaocu podataka</h3>
       <p>
-        Korisnik može u dnevniku pomenuti drugo lice imenom, ali ne treba da unosi
-        puno ime i prezime, adresu, broj telefona, imejl, identifikacione brojeve
-        ili druge podatke kojima se treće lice može neposredno identifikovati, osim
-        ako je to zaista neophodno i zakonito.
-      </p>
-
-      <h2 id="svrhe">6. Svrhe i pravni osnovi obrade</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Svrha</th>
-            <th>Podaci</th>
-            <th>Osnov</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Kreiranje i zaštita naloga</td>
-            <td>ime, prezime, datum rođenja, imejl, lozinka, tehnički podaci</td>
-            <td>izvršenje Uslova korišćenja i legitimni interes za bezbednost</td>
-          </tr>
-          <tr>
-            <td>Vođenje dnevnika i prikaz terapeutu</td>
-            <td>dnevnički sadržaj, raspoloženje, datum/vreme</td>
-            <td>izvršenje usluge i izričit pristanak za posebne vrste podataka</td>
-          </tr>
-          <tr>
-            <td>AI „Priprema za seansu“ i tromesečni sažetak</td>
-            <td>
-              vidljivi unosi, raniji sažeci i, kada je uključeno, zaključana
-              beleška terapeuta
-            </td>
-            <td>izvršenje usluge i izričit pristanak</td>
-          </tr>
-          <tr>
-            <td>Kalendar i obaveštenja</td>
-            <td>termin, status otkazivanja, identifikatori za push/imejl</td>
-            <td>izvršenje usluge</td>
-          </tr>
-          <tr>
-            <td>Podrška i rešavanje prijava</td>
-            <td>kontakt i sadržaj prijave, nužni tehnički podaci</td>
-            <td>izvršenje usluge, legitimni interes i pravne obaveze</td>
-          </tr>
-          <tr>
-            <td>Bezbednost i sprečavanje zloupotrebe</td>
-            <td>logovi prijava, IP, uređaj, aktivnosti naloga</td>
-            <td>legitimni interes za zaštitu korisnika i sistema</td>
-          </tr>
-          <tr>
-            <td>Anonimna statistika i unapređenje</td>
-            <td>anonimizovani zbirni podaci i povratne informacije</td>
-            <td>
-              legitimni interes; na anonimizovane podatke se ne primenjuju pravila
-              o ličnim podacima
-            </td>
-          </tr>
-        </tbody>
-      </table>
-      <p>
-        Kada je izričit pristanak neophodan za osnovnu funkciju dnevnika i AI
-        obrade, povlačenje pristanka znači da INNERA više ne može pružati tu
-        funkciju i može zahtevati deaktivaciju i brisanje naloga. Povlačenje ne
-        utiče na zakonitost obrade izvršene pre povlačenja.
-      </p>
-
-      <h2 id="posebne-vrste">7. Posebne vrste podataka i poverljivost dnevnika</h2>
-      <p>
-        Sadržaj dnevnika može otkriti podatke o mentalnom ili fizičkom zdravlju,
-        seksualnom životu, uverenjima, porodičnim odnosima ili druge posebno
-        osetljive informacije. Takve podatke obrađujemo samo u obimu potrebnom za
-        funkcije aplikacije i na osnovu izričitog pristanka korisnika.
-      </p>
-      <p>
-        Korisnik pri registraciji dobija jasno obaveštenje da su svi unosi
-        dostupni njegovom povezanom terapeutu. Pristup imaju samo korisnik,
-        povezani terapeut i izuzetno ovlašćena lica kada je pristup nužan radi
-        tehničkog problema, bezbednosnog incidenta, sprečavanja zloupotrebe ili
-        zakonske obaveze.
-      </p>
-      <div className="callout">
-        <p>
-          <strong>NEMA JAVNOG PROFILA KLIJENTA:</strong> Ime, pol, datum rođenja,
-          imejl, dnevnik, raspoloženje i druga iskustva korisnika nisu javno
-          vidljivi. Povezani terapeut u aplikaciji vidi ime i prezime korisnika i
-          njegov dnevnički sadržaj.
-        </p>
-      </div>
-
-      <h2 id="terapeut">8. Odnos sa povezanim terapeutom</h2>
-      <p>
-        Korisnik može imati samo jednog povezanog terapeuta. Terapeut poziva
-        korisnika putem linka, administrator odobrava nalog, a povezivanje je uslov
-        za korišćenje aplikacije.
-      </p>
-      <p>
-        Terapeut je nezavisan stručnjak i samostalno odgovara za svoj profesionalni
-        rad, komunikaciju sa klijentom, tumačenje podataka i poštovanje
-        profesionalne tajne. INNERA ne pruža psihoterapiju, ne postavlja dijagnozu
-        i nije strana u profesionalnom odnosu između terapeuta i klijenta.
-      </p>
-      <p>
-        Terapeut u okviru aplikacije može videti sve dnevničke unose klijenta,
-        koristiti opciju „Priprema za seansu“, unositi beleške o seansi i
-        upravljati terminima. Nema preuzimanja dnevnika, sažetaka ili
-        beležaka kao fajla.
-      </p>
-      <p>
-        Ako se veza sa terapeutom prekine, korisnik više ne ispunjava osnovni uslov
-        pristupa. Administrator može ograničiti pristup, ponuditi povezivanje
-        sa drugim odobrenim terapeutom ili, nakon potvrde korisnika, pokrenuti
-        brisanje naloga.
-      </p>
-
-      <h2 id="ai">9. Veštačka inteligencija</h2>
-      <h3>9.1. Priprema za seansu za terapeuta</h3>
-      <p>
-        Sažetak za terapeuta ne generiše se automatski. Terapeut ga pokreće klikom
-        na „Priprema za seansu“, najčešće nakon podsetnika pred termin iz
-        kalendara. Pri prvom korišćenju terapeut bira početni datum, pri čemu
-        period ne može biti duži od 180 dana. Naredna priprema po pravilu obuhvata
-        samo nove, ranije nesažete unose.
-      </p>
-      <p>
-        AI može izdvojiti kratak pregled po danima, značajne događaje, promene
-        raspoloženja, ponavljajuće teme i predloge tema koje terapeut može
-        razmotriti. Prethodni arhivirani sažeci i zaključana beleška terapeuta mogu
-        se koristiti kao kontekst radi kontinuiteta, bez menjanja originalnog
-        teksta beleške.
-      </p>
-      <h3>9.2. Tromesečni sažetak za korisnika</h3>
-      <p>
-        Nakon približno 90 dana korišćenja, sistem automatski može generisati lični
-        tromesečni pregled korisnikovih unosa. Taj pregled je namenjen korisniku i
-        prikazuje opšte teme, događaje i promene u njegovom iskustvu tokom perioda.
-      </p>
-      <h3>9.3. Ograničenja AI</h3>
-      <ul>
-        <li>AI nije terapeut, lekar niti hitna služba.</li>
-        <li>AI ne postavlja dijagnozu, ne određuje terapiju i ne donosi odluke o korisniku.</li>
-        <li>
-          Sažetak može biti nepotpun, netačan ili bez važnog konteksta; terapeut i
-          korisnik moraju ga kritički proveriti.
-        </li>
-        <li>
-          INNERA može privremeno isključiti AI funkcije radi održavanja,
-          bezbednosti ili sumnje u kvalitet rezultata.
-        </li>
-        <li>
-          Korisnik i terapeut mogu prijaviti problem sa AI sažetkom; sadržaju se
-          pristupa samo ako je to nužno za rešavanje prijave.
-        </li>
-      </ul>
-      <h3>9.4. AI dobavljač i zaštitne mere</h3>
-      <ul>
-        <li>
-          Planirani AI dobavljač: <mark>biće objavljeno pre početka primene</mark>
-        </li>
-        <li>
-          Lokacije obrade i podobrađivači: <mark>biće objavljeno pre početka primene</mark>
-        </li>
-        <li>
-          Rok zadržavanja kod AI dobavljača: <mark>biće objavljeno pre početka primene</mark>
-        </li>
-      </ul>
-      <p>
-        Pre produkcije mora biti ugovoreno i tehnički podešeno da se sadržaj INNERA
-        korisnika ne koristi za treniranje opštih AI modela. Prema AI dobavljaču
-        treba slati samo sadržaj potreban za konkretnu funkciju, bez imena, imejla
-        i drugih direktnih identifikatora kada god je to tehnički moguće.
-      </p>
-
-      <h2 id="primaoci">10. Sa kim delimo podatke</h2>
-      <p>
-        Podatke ne prodajemo i ne delimo sadržaj dnevnika sa oglašivačima. Podaci
-        mogu biti dostupni samo sledećim kategorijama primalaca:
+        Za potrebe obrade podataka o ličnosti putem aplikacije Innera, rukovalac
+        podataka (u daljem tekstu Vlasnik aplikacije) je:
       </p>
       <ul>
-        <li>povezanom terapeutu, u obimu opisanom ovom Politikom;</li>
-        <li>hosting i infrastrukturnom dobavljaču;</li>
-        <li>AI dobavljaču za generisanje sažetaka;</li>
-        <li>pružaocu transakcionog imejla i push notifikacija;</li>
-        <li>pružaocu analitike i izveštavanja o greškama, bez sadržaja dnevnika;</li>
-        <li>programerima i tehničkoj podršci samo izuzetno, u najmanjem potrebnom obimu;</li>
+        <li>Naziv / odgovorno lice: Marko Srdanović</li>
         <li>
-          nadležnim organima kada je otkrivanje zakonska obaveza ili je nužno radi
-          zaštite prava i bezbednosti.
-        </li>
-      </ul>
-      <ul>
-        <li>
-          Hosting provajder: Amazon Web Services (AWS), data-centar Frankfurt,
-          Nemačka (region eu-central-1)
-        </li>
-        <li>
-          Imejl servis: <mark>biće objavljeno pre početka primene</mark>
-        </li>
-        <li>
-          Push servis: <mark>biće objavljeno pre početka primene</mark>
-        </li>
-        <li>
-          Analitika / crash reporting: <mark>biće objavljeno pre početka primene</mark>
-        </li>
-      </ul>
-
-      <h2 id="prenosi">11. Serveri i međunarodni prenosi</h2>
-      <p>
-        Podaci će se čuvati na zasebnom serveru namenjenom aplikaciji INNERA.
-        Država i lokacija servera: Nemačka, AWS data-centar Frankfurt (region
-        eu-central-1). Podaci se čuvaju i obrađuju u Nemačkoj (EU).
-      </p>
-      <p>
-        Ako se podaci prenose van Republike Srbije, INNERA će prethodno proveriti
-        pravni osnov prenosa i primeniti odgovarajuće ugovorne i tehničke zaštitne
-        mere. Konkretne informacije biće unesene u konačnu Politiku pre objave.
-      </p>
-
-      <h2 id="bezbednost">12. Bezbednost i ograničeni administrativni pristup</h2>
-      <ul>
-        <li>enkripcija podataka u prenosu i, gde je primenljivo, u mirovanju;</li>
-        <li>kontrola pristupa prema ulozi i princip najmanjih ovlašćenja;</li>
-        <li>razdvajanje razvojnih, testnih i produkcionih podataka;</li>
-        <li>
-          zabrana korišćenja stvarnih dnevničkih podataka za testiranje kada
-          postoje testni ili pseudonimizovani podaci;
-        </li>
-        <li>evidencija izuzetnog pristupa: ko, kada, kom nalogu i iz kog razloga;</li>
-        <li>bezbedno upravljanje lozinkama, tajnama i API ključevima;</li>
-        <li>redovno ažuriranje, rezervne kopije i plan odgovora na incidente;</li>
-        <li>obaveza poverljivosti programera, podrške i drugih ovlašćenih lica.</li>
-      </ul>
-      <p>
-        Administrator i programeri nemaju redovan pristup dnevniku, beleškama ni AI
-        sažecima. Pristup je dozvoljen samo kada je neophodan radi rešavanja
-        tehničkog problema, bezbednosnog incidenta, sprečavanja zloupotrebe ili
-        izvršenja zakonske obaveze.
-      </p>
-      <p>
-        Korisnik je dužan da koristi jaku lozinku, da ne deli nalog i da odmah
-        prijavi sumnju na neovlašćen pristup. Nakon promene ili resetovanja lozinke
-        korisnik se odjavljuje sa svih uređaja.
-      </p>
-
-      <h2 id="rokovi">13. Rokovi čuvanja</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Kategorija</th>
-            <th>Rok / kriterijum</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Aktivan nalog, dnevnik, beleške i sažeci</td>
-            <td>dok je nalog aktivan i dok su potrebni za funkcije aplikacije</td>
-          </tr>
-          <tr>
-            <td>Nakon potvrđenog zahteva za brisanje</td>
-            <td>brisanje iz aktivnog sistema najkasnije u roku od 30 dana</td>
-          </tr>
-          <tr>
-            <td>Rezervne kopije</td>
-            <td>brisanje ili prepisivanje najkasnije u roku od 90 dana</td>
-          </tr>
-          <tr>
-            <td>Tehnički i bezbednosni logovi</td>
-            <td>do 12 meseci, osim kada incident ili postupak zahteva duže</td>
-          </tr>
-          <tr>
-            <td>Kontakt sa podrškom</td>
-            <td>
-              do 12 meseci od zatvaranja zahteva, osim ako je potrebno duže radi
-              spora ili incidenta
-            </td>
-          </tr>
-          <tr>
-            <td>Evidencija saglasnosti i prihvatanja dokumenata</td>
-            <td>do 5 godina nakon brisanja naloga, bez sadržaja dnevnika</td>
-          </tr>
-          <tr>
-            <td>Neaktivan nalog</td>
-            <td>može se obrisati nakon 24 meseca bez prijave, uz prethodno obaveštenje</td>
-          </tr>
-          <tr>
-            <td>Potpuno anonimizovana statistika</td>
-            <td>
-              dok je korisna za statistiku i unapređenje, bez mogućnosti ponovne
-              identifikacije
-            </td>
-          </tr>
-        </tbody>
-      </table>
-      <p>
-        Kada korisnik potvrdi brisanje naloga, iz INNERA sistema brišu se
-        njegov nalog, svi dnevnički unosi, korisnički i terapeutski AI sažeci,
-        termini i beleške terapeuta povezane sa tim nalogom, uz navedene tehničke
-        rokove. Nema funkcije preuzimanja ili izvoza tih podataka kao
-        fajla.
-      </p>
-
-      <h2 id="prava">14. Prava korisnika</h2>
-      <p>U skladu sa Zakonom o zaštiti podataka o ličnosti, korisnik može zahtevati:</p>
-      <ul>
-        <li>informacije i pristup svojim podacima;</li>
-        <li>ispravku ili dopunu netačnih podataka;</li>
-        <li>brisanje, kada su ispunjeni zakonski uslovi;</li>
-        <li>ograničenje obrade;</li>
-        <li>prenosivost podataka, kada je zakonski primenljiva;</li>
-        <li>prigovor obradi zasnovanoj na legitimnom interesu;</li>
-        <li>povlačenje pristanka, bez uticaja na prethodnu zakonitost obrade;</li>
-        <li>
-          podnošenje pritužbe Povereniku za informacije od javnog značaja i zaštitu
-          podataka o ličnosti.
-        </li>
-      </ul>
-      <p>
-        Zahtev se podnosi putem imejla za privatnost ili kroz dostupnu funkciju
-        aplikacije. Možemo tražiti razumno potrebnu potvrdu identiteta. Na zahtev
-        odgovaramo bez nepotrebnog odlaganja, najkasnije u zakonskom roku, koji je
-        po pravilu 30 dana, uz mogućnost produženja u složenim slučajevima u skladu
-        sa zakonom.
-      </p>
-      <p>
-        Poverenik: <a href="https://www.poverenik.rs">www.poverenik.rs</a>
-      </p>
-
-      <h2 id="brisanje">15. Brisanje naloga</h2>
-      <p>
-        Korisnik može pokrenuti zahtev za brisanje naloga direktno iz aplikacije.
-        Podrška može kontaktirati korisnika radi potvrde da zahtev zaista potiče od
-        njega, provere posledica brisanja i rešavanja eventualnog tehničkog
-        problema, ali zahtev se neće svesti samo na privremenu deaktivaciju.
-      </p>
-      <ul>
-        <li>
-          Putanja u aplikaciji: <mark>biće objavljena pre početka primene</mark>
-        </li>
-        <li>
-          Javna web-stranica za zahtev za brisanje:{" "}
-          <a href="https://innera-app.com/brisanje-naloga">
-            https://innera-app.com/brisanje-naloga
-          </a>
-        </li>
-      </ul>
-      <p>
-        Po konačnoj potvrdi, pristup se onemogućava i brisanje se sprovodi prema
-        rokovima iz odeljka 13. Korisniku se ne nudi ugrađeni izvoz podataka pre
-        brisanja, ali može posebno podneti zakonski zahtev za pristup ili kopiju
-        svojih podataka pre nego što brisanje bude završeno.
-      </p>
-
-      <h2 id="obavestenja">16. Obaveštenja i komunikacija</h2>
-      <p>
-        Aplikacija može slati funkcionalne poruke: potvrdu imejla, resetovanje lozinke,
-        obaveštenja o nalogu, pozivu/povezivanju, terminima, otkazivanju,
-        bezbednosnim incidentima i važnim izmenama pravnih dokumenata. Ne šaljemo
-        marketinške imejlove niti promotivne poruke.
-      </p>
-      <p>
-        Korisnik može isključiti podsetnik za dnevni unos i podsetnike za seansu 24
-        sata i 1 sat ranije. Obaveštenja važna za bezbednost naloga i
-        funkcionisanje odnosa sa terapeutom mogu ostati uključena.
-      </p>
-
-      <h2 id="sajt">17. Internet stranica, kolačići i kontakt-forma</h2>
-      <p>
-        Javna internet stranica INNERA služi za predstavljanje aplikacije,
-        objavljivanje pravnih dokumenata i kontakt sa podrškom. Neophodni kolačići
-        mogu se koristiti bez posebnog izbora kada su potrebni za osnovni rad
-        sajta. Analitički kolačići, ako budu uvedeni, neće se aktivirati pre
-        odgovarajućeg izbora korisnika.
-      </p>
-      <ul>
-        <li>Domen sajta: innera-app.com</li>
-        <li>
-          Cookie/analytics dobavljač: <mark>biće objavljeno pre početka primene</mark>
-        </li>
-        <li>
-          Primalac kontakt-forme:{" "}
+          Kontakt e-mail:{" "}
           <a href="mailto:app.innera@gmail.com">app.innera@gmail.com</a>
         </li>
       </ul>
-
-      <h2 id="izmene">18. Izmene Politike i jezik</h2>
       <p>
-        Politiku možemo menjati radi izmene zakona, bezbednosti ili
-        funkcionalnosti. Ako je izmena značajna, korisniku ćemo je prikazati pri
-        narednom ulasku i, kada je potrebno, zatražiti novo prihvatanje ili
-        pristanak. Korisnik koji ne prihvati obavezne izmene neće moći da nastavi
-        korišćenje aplikacije, ali može zatražiti brisanje naloga.
+        Rukovalac određuje svrhe i način obrade ličnih podataka korisnika u
+        skladu sa važećim propisima o zaštiti podataka o ličnosti.
+      </p>
+
+      <h2 id="svrha">3. Svrha obrade podataka</h2>
+      <p>Vaše podatke koristimo isključivo radi:</p>
+      <ul>
+        <li>kreiranja i održavanja korisničkog naloga;</li>
+        <li>omogućavanja korišćenja aplikacije;</li>
+        <li>čuvanja vašeg napretka;</li>
+        <li>sinhronizacije podataka između uređaja;</li>
+        <li>poboljšanja funkcionalnosti aplikacije;</li>
+        <li>pružanja korisničke podrške;</li>
+        <li>otkrivanja tehničkih problema;</li>
+        <li>zaštite bezbednosti sistema;</li>
+        <li>ispunjavanja zakonskih obaveza.</li>
+      </ul>
+
+      <h2 id="strucni-sadrzaj">4. Stručni sadržaj</h2>
+      <p>Sadržaj aplikacije pripremaju verifikovani stručnjaci.</p>
+      <p>
+        Verifikacija podrazumeva internu proveru stručnih kvalifikacija,
+        profesionalnog iskustva ili drugih relevantnih kriterijuma koje određuje
+        vlasnik aplikacije.
       </p>
       <p>
-        Politika može biti dostupna na srpskom, engleskom i ruskom jeziku. U
-        slučaju razlike u prevodu, merodavna je srpska verzija.
+        Sadržaj aplikacije predstavlja edukativni materijal namenjen ličnom
+        razvoju i ne predstavlja individualno savetovanje, psihološku terapiju,
+        medicinsku dijagnozu niti zdravstvenu uslugu.
+      </p>
+
+      <h3>4.1. Upotreba veštačke inteligencije (AI)</h3>
+      <p>
+        Aplikacija koristi tehnologiju veštačke inteligencije (AI) u
+        ograničenom obimu i isključivo radi tehničke obrade korisničkog unosa.
+      </p>
+      <p>
+        Kada korisnik dostavi svoje odgovore ili opis situacije namenjen
+        stručnjaku, AI se može koristiti za analizu, sažimanje i strukturiranje
+        tog sadržaja kako bi informacije bile jasnije i preglednije za
+        stručnjaka koji ih razmatra.
+      </p>
+      <p>
+        Veštačka inteligencija ne donosi odluke, ne pruža stručne savete, ne
+        postavlja dijagnoze, ne daje psihološke procene niti samostalno
+        komunicira sa korisnikom. Sve stručne procene, odgovore, preporuke i
+        smernice donose isključivo verifikovani stručnjaci.
+      </p>
+      <p>
+        Dakle, AI je pomoćni alat za obradu teksta, dok stručnjaci ostaju
+        jedini koji pružaju stručne odgovore i preporuke.
+      </p>
+      <p>
+        Podaci obrađeni uz pomoć AI koriste se samo u meri neophodnoj za
+        pružanje navedene funkcionalnosti i obrađuju se uz primenu odgovarajućih
+        tehničkih i organizacionih mera zaštite.
+      </p>
+
+      <h2 id="deljenje">5. Deljenje podataka</h2>
+      <p>Vaše lične podatke ne prodajemo niti iznajmljujemo trećim licima.</p>
+      <p>Podaci mogu biti dostupni isključivo:</p>
+      <ul>
+        <li>pružaocima cloud infrastrukture;</li>
+        <li>servisima za analitiku;</li>
+        <li>servisima za obradu plaćanja (ukoliko postoji pretplata);</li>
+        <li>nadležnim državnim organima kada je to propisano zakonom.</li>
+      </ul>
+      <p>
+        Svi naši partneri imaju obavezu da podatke obrađuju u skladu sa važećim
+        propisima.
+      </p>
+
+      <h2 id="cuvanje">6. Čuvanje podataka</h2>
+      <p>
+        Lični podaci korisnika čuvaju se na bezbednoj cloud infrastrukturi koju
+        obezbeđuje Amazon Web Services (AWS), u data centru koji se nalazi u
+        Frankfurtu, Savezna Republika Nemačka (AWS Region: Europe – Frankfurt /
+        eu-central-1).
+      </p>
+      <p>
+        Podaci se obrađuju i čuvaju u skladu sa visokim standardima bezbednosti
+        koje primenjuje AWS, uključujući fizičku, mrežnu i logičku zaštitu
+        infrastrukture.
+      </p>
+      <p>
+        Pristup podacima imaju isključivo ovlašćena lica kojima je pristup
+        neophodan radi održavanja i pružanja usluge. Preduzimamo odgovarajuće
+        tehničke i organizacione mere kako bismo zaštitili lične podatke od
+        neovlašćenog pristupa, izmene, gubitka, uništenja ili drugog oblika
+        nezakonite obrade.
+      </p>
+      <p>
+        Kako se serveri nalaze na teritoriji Evropske unije, obrada i čuvanje
+        podataka odvijaju se u skladu sa važećim propisima o zaštiti podataka o
+        ličnosti, uključujući, kada je primenljivo, Opštu uredbu o zaštiti
+        podataka (GDPR).
+      </p>
+      <p>
+        Lični podaci se primarno obrađuju i čuvaju na serverima koji se nalaze u
+        Evropskoj uniji. Ukoliko u budućnosti bude potrebno da se određena
+        obrada podataka vrši van Evropske unije, takav prenos će biti sproveden
+        u skladu sa važećim propisima o zaštiti podataka o ličnosti i uz primenu
+        odgovarajućih zaštitnih mera.
+      </p>
+      <p>Vaše podatke čuvamo onoliko dugo koliko je potrebno radi:</p>
+      <ul>
+        <li>pružanja usluge;</li>
+        <li>ispunjavanja zakonskih obaveza;</li>
+        <li>rešavanja eventualnih sporova;</li>
+        <li>zaštite naših legitimnih interesa.</li>
+      </ul>
+      <p>Po isteku perioda čuvanja podaci se brišu ili trajno anonimizuju.</p>
+
+      <h3>6.1. Tehničke mere zaštite podataka</h3>
+      <p>
+        Radi zaštite privatnosti i bezbednosti korisničkih podataka primenjujemo
+        odgovarajuće tehničke i organizacione mere zaštite, uključujući:
+      </p>
+      <ul>
+        <li>
+          čuvanje podataka na bezbednoj cloud infrastrukturi Amazon Web Services
+          (AWS) u regionu Europe – Frankfurt, Savezna Republika Nemačka
+          (eu-central-1); podaci se obrađuju i čuvaju u skladu sa visokim
+          standardima bezbednosti koje primenjuje AWS, uključujući fizičku,
+          mrežnu i logičku zaštitu infrastrukture;
+        </li>
+        <li>
+          enkripcija podataka u prenosu (encryption in transit) ostvaruje se
+          korišćenjem HTTPS protokola uz primenu TLS 1.2 i TLS 1.3. Za zaštitu
+          poverljivosti i integriteta komunikacije koriste se savremeni
+          kriptografski mehanizmi, uključujući AES-256-GCM kao podržani
+          algoritam za šifrovanje i ECDHE (Elliptic Curve Diffie–Hellman
+          Ephemeral) za bezbednu razmenu kriptografskih ključeva i obezbeđivanje
+          svojstva Perfect Forward Secrecy (PFS). Radi dodatne zaštite
+          komunikacije primenjuje se HTTP Strict Transport Security (HSTS), čime
+          se korisničkim uređajima nalaže uspostavljanje komunikacije isključivo
+          putem bezbednog HTTPS protokola, dok se svaki pokušaj pristupa putem
+          nezaštićenog HTTP protokola automatski preusmerava na HTTPS. Vlasnik
+          aplikacije zadržava pravo da u budućnosti unapredi ili izmeni
+          korišćene kriptografske algoritme, verzije protokola i bezbednosne
+          parametre u skladu sa razvojem bezbednosnih standarda i najboljih
+          praksi, bez umanjenja nivoa zaštite korisničkih podataka;
+        </li>
+        <li>
+          heširanje korisničkih lozinki primenom savremenih kriptografskih
+          algoritama namenjenih za zaštitu lozinki. Korisničke lozinke ne
+          čuvaju se u čitljivom (plaintext) obliku. Za zaštitu lozinki
+          primenjuje se algoritam Argon2id, uz korišćenje jedinstvenog nasumično
+          generisanog (random) salt-a za svakog korisnika. Parametri algoritma
+          tokom trenutne implementacije obuhvataju približno 19 MiB memorije, 2
+          iteracije i paralelizam 1, u skladu sa preporukama OWASP za bezbedno
+          skladištenje lozinki. Vlasnik aplikacije zadržava pravo da ove
+          parametre u budućnosti unapredi radi usklađivanja sa razvojem
+          bezbednosnih standarda i tehničkih mogućnosti;
+        </li>
+        <li>
+          enkripcija podataka u mirovanju (encryption at rest) primenjuje se nad
+          bazom podataka PostgreSQL koja se izvršava u okviru usluge Amazon
+          Relational Database Service (Amazon RDS) u AWS Region Europe
+          (Frankfurt) – eu-central-1. Podaci se štite enkripcijom skladišta
+          korišćenjem AWS Key Management Service (AWS KMS) i kriptografskog
+          algoritma AES-256, u skladu sa bezbednosnim mehanizmima koje
+          obezbeđuje AWS. Enkripcija u mirovanju obuhvata podatke uskladištene u
+          bazi podataka, automatske i ručne rezervne kopije (backups), snapshots
+          baze podataka, kao i transakcione i druge logove koji su deo RDS
+          infrastrukture. Ključevi za enkripciju upravljaju se putem AWS KMS, uz
+          primenu odgovarajućih kontrola pristupa i bezbednosnih mehanizama koje
+          obezbeđuje AWS. Vlasnik aplikacije zadržava pravo da u budućnosti
+          unapredi ili izmeni tehničke mehanizme enkripcije i upravljanja
+          ključevima radi usklađivanja sa razvojem bezbednosnih standarda i
+          najboljih praksi, bez umanjenja nivoa zaštite korisničkih podataka;
+        </li>
+        <li>
+          kontrolu pristupa podacima, pri čemu pristup imaju isključivo
+          ovlašćena lica kojima je on neophodan za obavljanje njihovih dužnosti;
+        </li>
+        <li>
+          redovno ažuriranje sistema, praćenje bezbednosnih događaja i primenu
+          mera za zaštitu od neovlašćenog pristupa, izmene, gubitka ili
+          uništenja podataka;
+        </li>
+        <li>
+          ograničenje broja neuspešnih pokušaja prijavljivanja, pri čemu se
+          nakon određenog broja uzastopnih neuspešnih pokušaja može privremeno
+          ograničiti ili odložiti mogućnost narednih pokušaja prijavljivanja
+          radi zaštite korisničkih naloga od neovlašćenog pristupa i
+          automatizovanih napada;
+        </li>
+        <li>
+          bezbedno upravljanje promenom lozinke, pri čemu promena korisničke
+          lozinke može zahtevati odgovarajuću proveru identiteta korisnika, a
+          nakon uspešne promene lozinke aktivne sesije na drugim uređajima mogu
+          biti automatski opozvane ili zahtevati ponovno prijavljivanje radi
+          zaštite korisničkog naloga;
+        </li>
+        <li>
+          mogućnost odjavljivanja sa svih uređaja, kojom korisnik može opozvati
+          aktivne sesije i zahtevati ponovno prijavljivanje na svim uređajima na
+          kojima je prethodno bio prijavljen;
+        </li>
+        <li>
+          bezbedno čuvanje autentifikacionih podataka na korisničkim uređajima,
+          pri čemu se poverljivi podaci potrebni za autentifikaciju ili
+          održavanje korisničke sesije čuvaju korišćenjem bezbednosnih
+          mehanizama operativnog sistema, uključujući iOS Keychain na Apple
+          uređajima i Android Keystore na Android uređajima, u skladu sa
+          mogućnostima platforme;
+        </li>
+        <li>
+          bezbedno upravljanje tajnim podacima (secrets), pri čemu se poverljivi
+          podaci sistema, kao što su API ključevi, pristupni tokeni,
+          kriptografski ključevi i druge tajne vrednosti, čuvaju i njima se
+          upravlja korišćenjem usluge AWS Secrets Manager. Takvi podaci se ne
+          ugrađuju u izvorni kod aplikacije niti se trajno čuvaju u
+          repozitorijumu izvornog koda ili drugim javno dostupnim lokacijama.
+        </li>
+      </ul>
+      <p>
+        Kako se serveri nalaze na teritoriji Evropske unije, obrada i čuvanje
+        podataka odvijaju se u skladu sa važećim propisima o zaštiti podataka o
+        ličnosti, uključujući, kada je primenljivo, Opštu uredbu o zaštiti
+        podataka (GDPR).
+      </p>
+      <p>
+        Iako primenjujemo odgovarajuće tehničke i organizacione mere zaštite u
+        skladu sa dobrim praksama informacione bezbednosti, nijedan sistem za
+        prenos ili skladištenje podataka ne može garantovati apsolutnu
+        bezbednost. Neprestano radimo na unapređenju naših bezbednosnih mera
+        kako bismo rizik sveli na najmanju moguću meru.
+      </p>
+
+      <h3>6.1.1. Posebne odredbe za test fazu aplikacije</h3>
+      <p>
+        Tokom test faze aplikacije, podaci se čuvaju na serveru čiji je disk za
+        skladištenje podataka zaštićen enkripcijom na nivou infrastrukture (disk
+        encryption).
+      </p>
+      <p>
+        U ovoj fazi razvoja aplikacije, lični podaci korisnika, odgovori,
+        beleške i drugi korisnički unosi ne primenjuju dodatnu enkripciju na
+        nivou baze podataka ili pojedinačnih zapisa (application-level ili
+        field-level encryption), već se njihova zaštita zasniva na bezbednosti
+        servera, kontroli pristupa, enkripciji komunikacije (TLS) i drugim
+        tehničkim i organizacionim merama zaštite opisanim u ovoj Politici
+        privatnosti.
+      </p>
+      <p>
+        Vlasnik aplikacije planira dalje unapređenje bezbednosnih mehanizama
+        tokom razvoja aplikacije, uključujući mogućnost uvođenja dodatnih nivoa
+        enkripcije podataka kada to bude tehnički i organizaciono opravdano.
+      </p>
+
+      <h3>6.1.2. Planirane bezbednosne mere nakon završetka test faze</h3>
+      <p>
+        Po završetku test faze i prelasku na punu (produkcionu) verziju
+        aplikacije, planirano je uvođenje dodatnih mera zaštite korisničkih
+        podataka.
+      </p>
+      <p>
+        Dnevnički zapisi, odgovori na programe, lične beleške, ciljevi i drugi
+        korisnički unosi biće zaštićeni dodatnom enkripcijom na nivou aplikacije
+        ili baze podataka, kako bi im se pristup omogućio isključivo u skladu sa
+        predviđenim funkcionalnostima aplikacije.
+      </p>
+      <p>
+        Podaci neophodni za funkcionisanje korisničkog naloga, kao što su ime i
+        prezime (ukoliko ih korisnik unese), korisničko ime, e-mail adresa,
+        datum registracije i drugi identifikacioni podaci, neće biti predmet
+        navedene dodatne enkripcije sadržaja, jer je njihova obrada neophodna
+        radi autentifikacije korisnika, upravljanja korisničkim nalogom,
+        pružanja korisničke podrške, izvršavanja zakonskih obaveza i drugih
+        tehničkih i organizacionih funkcionalnosti aplikacije. Ovi podaci će i
+        dalje biti zaštićeni odgovarajućim tehničkim i organizacionim merama,
+        uključujući kontrolu pristupa, enkripciju komunikacije, zaštitu
+        infrastrukture i druge bezbednosne mehanizme opisane u ovoj Politici
+        privatnosti.
+      </p>
+
+      <h2 id="bezbednost">7. Bezbednost podataka</h2>
+      <p>
+        Primenjujemo odgovarajuće tehničke i organizacione mere zaštite koje
+        uključuju:
+      </p>
+      <ul>
+        <li>šifrovanje komunikacije;</li>
+        <li>zaštitu korisničkih naloga;</li>
+        <li>ograničen pristup podacima;</li>
+        <li>redovno ažuriranje sistema;</li>
+        <li>zaštitu od neovlašćenog pristupa;</li>
+        <li>enkripciju podataka u prenosu;</li>
+        <li>heširanje lozinke.</li>
+      </ul>
+      <p>
+        Radi zaštite bezbednosti sistema mogu se evidentirati informacije o
+        prijavljivanju korisnika, pristupu nalogu i drugim bezbednosno
+        relevantnim događajima.
+      </p>
+      <p>
+        Radi zaštite od gubitka podataka mogu se izrađivati rezervne kopije
+        (backup) podataka. Rezervne kopije zaštićene su istim ili višim nivoom
+        bezbednosnih mera kao i primarni podaci.
+      </p>
+      <p>
+        U slučaju bezbednosnog incidenta koji može uticati na prava i slobode
+        korisnika, preduzećemo odgovarajuće mere u skladu sa važećim propisima,
+        uključujući obaveštavanje nadležnih organa i korisnika kada je to
+        potrebno.
+      </p>
+      <p>
+        Korisnik ima pravo da podnese pritužbu nadležnom organu za zaštitu
+        podataka o ličnosti ukoliko smatra da se njegovi podaci obrađuju
+        suprotno zakonu.
+      </p>
+      <p>
+        Iako preduzimamo razumne mere zaštite, nijedan sistem nije potpuno imun
+        na bezbednosne rizike.
+      </p>
+
+      <h2 id="pretplata">8. Pretplata i plaćene usluge</h2>
+      <p>
+        Ukoliko aplikacija u budućnosti uvede mogućnost korišćenja plaćenih
+        funkcionalnosti, premium sadržaja, programa ili drugih usluga putem
+        pretplate, korisnicima će pre aktivacije pretplate biti jasno prikazani
+        svi relevantni uslovi, uključujući cenu, trajanje pretplatničkog
+        perioda, način plaćanja i eventualne posebne uslove korišćenja.
+      </p>
+      <p>
+        Pretplata može biti dostupna u različitim vremenskim periodima, kao što
+        su mesečna ili godišnja pretplata, u zavisnosti od ponude dostupne u
+        trenutku kupovine.
+      </p>
+      <p>
+        Pretplata omogućava pristup funkcionalnostima i sadržajima aplikacije,
+        ali sama po sebi ne predstavlja garanciju određenog rezultata ličnog
+        razvoja niti zamenu za individualni stručni rad, osim ukoliko je takva
+        usluga izričito navedena u okviru konkretne ponude.
+      </p>
+      <p>
+        Aktiviranjem pretplate korisnik prihvata obavezu plaćanja izabranog
+        pretplatničkog modela i potvrđuje da je upoznat sa uslovima plaćanja.
+      </p>
+      <p>
+        Ukoliko pretplata uključuje automatsko obnavljanje, korisnik će o tome
+        biti jasno obavešten pre završetka kupovine. Automatsko obnavljanje može
+        biti otkazano u skladu sa pravilima platforme putem koje je pretplata
+        izvršena (npr. App Store ili Google Play).
+      </p>
+      <p>
+        Cene, dostupne metode plaćanja, periodi pretplate i mogućnosti
+        otkazivanja mogu biti izmenjeni u budućnosti. Promene neće uticati na
+        već aktivirane pretplate do isteka njihovog ugovorenog perioda, osim ako
+        je drugačije dozvoljeno važećim propisima.
+      </p>
+      <p>
+        Povraćaj sredstava (refundacija) vršiće se u skladu sa pravilima
+        platforme preko koje je kupovina izvršena, kao i u skladu sa važećim
+        zakonima o zaštiti potrošača.
+      </p>
+      <p>
+        Vlasnik aplikacije zadržava pravo da ograniči, promeni ili ukine
+        pojedine pretplatničke modele uz prethodno obaveštavanje korisnika, kada
+        je to potrebno.
+      </p>
+      <p>
+        Ne garantujemo da će aplikacija biti dostupna bez prekida u svakom
+        trenutku. Mogući su privremeni prekidi zbog održavanja, unapređenja
+        sistema ili nepredviđenih tehničkih okolnosti.
+      </p>
+      <p>
+        Vlasnik aplikacije neće odgovarati za privremenu nedostupnost usluge ili
+        nemogućnost izvršavanja obaveza nastalu usled okolnosti koje nije mogao
+        razumno da predvidi ili spreči, uključujući elementarne nepogode,
+        prekide u radu mreža, nestanak električne energije ili druge događaje
+        više sile.
+      </p>
+      <p>
+        Radi dodatne zaštite korisničkih naloga primenjuju se mehanizmi za
+        ograničavanje broja neuspešnih pokušaja prijavljivanja, upravljanje
+        aktivnim korisničkim sesijama i opoziv svih aktivnih sesija nakon
+        promene lozinke ili kada je to neophodno iz bezbednosnih razloga.
+      </p>
+
+      <h2 id="prava">9. Prava korisnika</h2>
+      <p>U skladu sa važećim propisima imate pravo da:</p>
+      <ul>
+        <li>zatražite pristup svojim podacima;</li>
+        <li>zatražite ispravku netačnih podataka;</li>
+        <li>zahtevate brisanje svojih podataka;</li>
+        <li>ograničite obradu podataka kada je to primenljivo;</li>
+        <li>uložite prigovor na obradu;</li>
+        <li>zatražite prenosivost podataka kada je primenljivo;</li>
+        <li>
+          povučete datu saglasnost, kada se obrada zasniva na saglasnosti.
+        </li>
+      </ul>
+      <p>
+        Zahteve možete podneti putem kontakt adrese navedene u članu 13. ovog
+        dokumenta.
+      </p>
+
+      <h2 id="brisanje">10. Brisanje korisničkog naloga</h2>
+      <p>Korisnik može u svakom trenutku zatražiti brisanje svog naloga.</p>
+      <p>
+        Zahtevi za brisanje naloga biće obrađeni bez nepotrebnog odlaganja, a
+        najkasnije u rokovima propisanim važećim zakonima, osim kada postoji
+        zakonska obaveza čuvanja određenih podataka.
+      </p>
+      <p>
+        Nakon obrade zahteva, lični podaci će biti obrisani ili anonimizovani,
+        osim onih koje smo dužni da čuvamo u skladu sa zakonom.
+      </p>
+
+      <h2 id="maloletni">11. Maloletni korisnici</h2>
+      <p>
+        Aplikacija nije namenjena deci mlađoj od 16 godina bez saglasnosti
+        roditelja ili zakonskog zastupnika, ukoliko je takva saglasnost
+        propisana važećim zakonima.
+      </p>
+      <p>
+        Ukoliko saznamo da su podaci deteta prikupljeni bez odgovarajuće
+        saglasnosti, preduzećemo razumne mere za njihovo brisanje.
+      </p>
+
+      <h3>11.1. Dostupnost test verzije i starosno ograničenje korisnika</h3>
+      <p>
+        Tokom početne test faze aplikacija će biti dostupna isključivo
+        punoletnim korisnicima, odnosno osobama koje imaju navršenih 18 godina
+        života.
+      </p>
+      <p>
+        Ovo ograničenje se uvodi radi kontrolisanog testiranja funkcionalnosti
+        aplikacije, procene korisničkog iskustva i obezbeđivanja odgovarajućeg
+        nivoa zaštite korisnika tokom razvoja i unapređenja platforme.
+      </p>
+      <p>
+        Korisnik potvrđuje da ispunjava uslov punoletstva prilikom registracije
+        i korišćenja aplikacije. Aplikacija zadržava pravo da ograniči ili ukine
+        pristup korisnicima za koje se utvrdi da ne ispunjavaju navedeni uslov.
+      </p>
+      <p>
+        Nakon završetka test faze, dostupnost aplikacije određenim starosnim
+        grupama može biti proširena u skladu sa izmenjenim uslovima korišćenja,
+        tehničkim mogućnostima i važećim propisima o zaštiti podataka o
+        ličnosti.
+      </p>
+
+      <h2 id="izmene">12. Izmene Politike privatnosti</h2>
+      <p>
+        Zadržavamo pravo da povremeno izmenimo ovu Politiku privatnosti radi
+        usklađivanja sa zakonskim promenama ili unapređenja naših usluga.
+      </p>
+      <p>Najnovija verzija će uvek biti dostupna u aplikaciji.</p>
+
+      <h2 id="kontakt">13. Kontakt</h2>
+      <p>
+        Tokom test faze aplikacije, za pitanja u vezi sa privatnošću, obradom
+        podataka i korišćenjem aplikacije možete nas kontaktirati putem:
+      </p>
+      <ul>
+        <li>
+          E-mail adresa:{" "}
+          <a href="mailto:app.innera@gmail.com">app.innera@gmail.com</a>
+        </li>
+      </ul>
+      <p>
+        Tim odgovoran za razvoj i upravljanje aplikacijom odgovaraće na zahteve
+        korisnika u vezi sa njihovim pravima i zaštitom ličnih podataka.
+      </p>
+
+      <h2 id="odricanje">14. Odricanje od odgovornosti</h2>
+      <p>
+        Aplikacija je namenjena podršci ličnom razvoju, učenju i samorefleksiji.
+      </p>
+      <p>
+        Sadržaj aplikacije ne predstavlja medicinski savet, psihološku terapiju,
+        dijagnozu niti zamenu za stručnu zdravstvenu ili psihološku pomoć.
+      </p>
+      <div className="callout">
+        <p>
+          <strong>Aplikacija nije namenjena za hitne slučajeve.</strong>{" "}
+          Aplikacija nije namenjena za pružanje pomoći u hitnim medicinskim,
+          psihološkim ili drugim kriznim situacijama. Ukoliko korisnik smatra da
+          se nalazi u neposrednoj opasnosti ili mu je potrebna hitna medicinska
+          ili psihološka pomoć, treba bez odlaganja kontaktirati nadležne hitne
+          službe ili odgovarajuću zdravstvenu ustanovu.
+        </p>
+      </div>
+      <p>
+        Ukoliko u okviru funkcionalnosti aplikacije verifikovani stručnjak, na
+        osnovu sadržaja koji mu je dostavljen kroz predviđene funkcionalnosti
+        aplikacije, proceni da postoji ozbiljan rizik po život ili zdravlje
+        korisnika, može preporučiti obraćanje nadležnim hitnim službama ili
+        zdravstvenoj ustanovi, u meri dozvoljenoj važećim propisima.
+      </p>
+      <p>
+        Ukoliko korisnik ima ozbiljne psihološke, emocionalne ili zdravstvene
+        poteškoće, preporučuje se obraćanje odgovarajućem kvalifikovanom
+        stručnjaku ili nadležnoj zdravstvenoj ustanovi.
+      </p>
+
+      <h2 id="zavrsne">15. Završne odredbe</h2>
+      <p>
+        Ova Politika privatnosti predstavlja sastavni deo uslova korišćenja
+        aplikacije Innera i primenjuje se na sve korisnike aplikacije od
+        trenutka njenog prihvatanja.
+      </p>
+      <p>
+        Korišćenjem aplikacije korisnik potvrđuje da je upoznat sa načinom
+        prikupljanja, obrade i zaštite svojih ličnih podataka, kao i sa pravima
+        koja mu pripadaju u skladu sa važećim propisima o zaštiti podataka o
+        ličnosti.
+      </p>
+      <p>
+        Ukoliko se pojedine odredbe ove Politike privatnosti pokažu nevažećim
+        ili neprimenjivim, to neće uticati na važenje ostalih odredbi. Nevažeća
+        ili neprimenjiva odredba biće zamenjena odredbom koja najbliže ostvaruje
+        prvobitnu nameru i svrhu te odredbe.
+      </p>
+      <p>
+        Ova Politika privatnosti može biti izmenjena ili dopunjena u bilo kom
+        trenutku radi usklađivanja sa promenama u načinu rada aplikacije,
+        tehnološkim unapređenjima ili promenama važećih zakonskih propisa.
+      </p>
+      <p>
+        O značajnim izmenama Politike privatnosti korisnici će biti obavešteni
+        putem aplikacije, elektronske pošte ili drugog odgovarajućeg načina
+        komunikacije, kada je to potrebno.
+      </p>
+      <p>
+        Nastavkom korišćenja aplikacije nakon stupanja na snagu izmenjene
+        Politike privatnosti smatra se da je korisnik upoznat sa izmenama i da
+        ih prihvata.
+      </p>
+      <p>
+        Za sva pitanja, zahteve ili nedoumice u vezi sa ovom Politikom
+        privatnosti, korisnici mogu kontaktirati vlasnika aplikacije putem
+        kontakt podataka navedenih u odeljku „Kontakt“.
+      </p>
+
+      <h3>15.1. Promene funkcionalnosti aplikacije</h3>
+      <p>
+        Vlasnik aplikacije zadržava pravo da u skladu sa razvojem proizvoda,
+        unapređenjem korisničkog iskustva i promenama tehničkih mogućnosti
+        izmeni, dopuni ili ukloni pojedine funkcionalnosti aplikacije.
+      </p>
+      <p>
+        Svaka promena koja utiče na način obrade ličnih podataka biće
+        odgovarajuće dokumentovana kroz izmene ove Politike privatnosti, a
+        korisnici će biti obavešteni na primeren način.
+      </p>
+      <p>
+        Promene u korišćenju tehnologije veštačke inteligencije, načinu obrade
+        korisničkog sadržaja ili načinu komunikacije sa verifikovanim
+        stručnjacima biće sprovedene uz poštovanje principa transparentnosti i
+        zaštite privatnosti korisnika.
       </p>
     </LegalShell>
   );
