@@ -4,23 +4,42 @@ import Reveal from "@/components/Reveal";
 import Wave from "@/components/Wave";
 import AnimatedIcon, { type AnimatedIconName } from "@/components/AnimatedIcon";
 
+const APP_STORE_URL =
+  "https://apps.apple.com/rs/app/innera-dnevnik-emocija/id6807064972";
+const GOOGLE_PLAY_URL =
+  "https://play.google.com/store/apps/details?id=com.underpond.innera";
+
 function StoreBadges({ className = "" }: { className?: string }) {
   return (
     <div className={`flex flex-col sm:flex-row items-center gap-3 ${className}`}>
-      <Image
-        src="/app-store-badge.svg"
-        alt="Download on the App Store"
-        width={120}
-        height={40}
-        className="h-[52px] w-auto transition-transform hover:scale-[1.03]"
-      />
-      <Image
-        src="/google-play-badge.png"
-        alt="Get it on Google Play"
-        width={646}
-        height={250}
-        className="h-[78px] w-auto transition-transform hover:scale-[1.03]"
-      />
+      <a
+        href={APP_STORE_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Preuzmi INNERA aplikaciju na App Store-u"
+      >
+        <Image
+          src="/app-store-badge.svg"
+          alt="Download on the App Store"
+          width={120}
+          height={40}
+          className="h-[52px] w-auto transition-transform hover:scale-[1.03]"
+        />
+      </a>
+      <a
+        href={GOOGLE_PLAY_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Preuzmi INNERA aplikaciju na Google Play-u"
+      >
+        <Image
+          src="/google-play-badge.png"
+          alt="Get it on Google Play"
+          width={646}
+          height={250}
+          className="h-[78px] w-auto transition-transform hover:scale-[1.03]"
+        />
+      </a>
     </div>
   );
 }
@@ -110,7 +129,7 @@ export default function Home() {
               <StoreBadges className="justify-center md:justify-start" />
               <div className="mt-6 flex flex-wrap items-center justify-center md:justify-start gap-2 text-xs font-medium text-white/60">
                 <span className="bg-white/10 backdrop-blur px-3 py-1.5 rounded-full">
-                  Uskoro dostupno
+                  Dostupno za iOS i Android
                 </span>
                 <span className="bg-white/10 backdrop-blur px-3 py-1.5 rounded-full">
                   18+
@@ -233,6 +252,41 @@ export default function Home() {
               </Reveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* ============ VIDEO (INNERA za jedan minut) ============ */}
+      <section id="video" className="relative bg-white scroll-mt-16 overflow-hidden">
+        <div className="mx-auto max-w-5xl px-6 pb-20 md:pb-24">
+          <Reveal className="text-center mb-10">
+            <p className="inline-block text-blue text-xs font-bold uppercase tracking-widest bg-surface border border-[rgba(62,143,194,0.25)] px-4 py-1.5 rounded-full mb-4">
+              Video
+            </p>
+            <h2 className="text-3xl md:text-[2.6rem] font-black tracking-tight mb-4">
+              INNERA za jedan minut
+            </h2>
+            <p className="text-muted max-w-xl mx-auto">
+              Pogledaj kako aplikacija izgleda u praksi, za korisnike i za
+              stručnjake.
+            </p>
+          </Reveal>
+          <Reveal>
+            <div className="relative">
+              <div className="glow glow-sky w-80 h-80 -top-16 -left-16" />
+              <div className="relative overflow-hidden rounded-[2rem] bg-navy shadow-card">
+                <video
+                  className="block w-full h-auto aspect-video"
+                  controls
+                  playsInline
+                  preload="none"
+                  poster="/video/innera-poster.jpg"
+                  aria-label="Video prikaz INNERA aplikacije"
+                >
+                  <source src="/video/innera.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          </Reveal>
         </div>
       </section>
 
@@ -487,7 +541,7 @@ export default function Home() {
               Spremni kad i ti
             </h2>
             <p className="text-ink/65 max-w-md mx-auto mb-9">
-              INNERA uskoro stiže na App Store i Google Play. Tokom testnog
+              INNERA je dostupna na App Store i Google Play. Tokom testnog
               perioda pristup dobijaš na poziv stručnjaka.
             </p>
             <StoreBadges className="justify-center" />
