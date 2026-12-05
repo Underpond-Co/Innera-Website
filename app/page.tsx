@@ -150,7 +150,7 @@ export default function Home() {
           >
             <div className="absolute top-1/2 left-1/2 md:left-2/3 -translate-x-1/2 -translate-y-1/2 size-[340px] md:size-[420px] rounded-full bg-brand/20 blur-2xl" />
             <Image
-              src="/screens/user-home.png"
+              src="/screens/user-home.webp"
               alt="Početni ekran INNERA aplikacije sa dnevnim izveštajem i sledećim terminom"
               width={490}
               height={944}
@@ -194,7 +194,7 @@ export default function Home() {
                   </p>
                 </div>
                 <Image
-                  src="/screens/user-dnevnik.png"
+                  src="/screens/user-dnevnik.webp"
                   alt="Dnevnik sa kalendarom i prethodnim unosima"
                   width={490}
                   height={944}
@@ -278,11 +278,11 @@ export default function Home() {
                   className="block w-full h-auto aspect-video"
                   controls
                   playsInline
-                  preload="none"
+                  preload="metadata"
                   poster="/video/innera-poster.jpg"
                   aria-label="Video prikaz INNERA aplikacije"
                 >
-                  <source src="/video/innera.mp4" type="video/mp4" />
+                  <source src="/video/innera-720.mp4" type="video/mp4" />
                 </video>
               </div>
             </div>
@@ -369,14 +369,14 @@ export default function Home() {
               <div className="relative flex justify-center gap-6">
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 size-[340px] rounded-full bg-brand/15 blur-3xl" />
                 <Image
-                  src="/screens/terapeut-klijenti.png"
+                  src="/screens/terapeut-klijenti.webp"
                   alt="Profil klijenta sa trendom raspoloženja za poslednjih 7 dana"
                   width={490}
                   height={944}
                   className="relative w-[260px] xl:w-[280px]"
                 />
                 <Image
-                  src="/screens/terapeut-termini.png"
+                  src="/screens/terapeut-termini.webp"
                   alt="Pregled zakazanih termina za stručnjaka"
                   width={490}
                   height={944}
@@ -413,17 +413,17 @@ export default function Home() {
           <div className="flex flex-wrap items-center justify-center gap-8 md:gap-12">
             {[
               {
-                src: "/screens/user-dnevni-unos.png",
+                src: "/screens/user-dnevni-unos.webp",
                 alt: "Ekran dnevnog unosa sa izborom raspoloženja i emocija",
                 cls: "w-[220px] md:w-[280px] md:translate-y-6",
               },
               {
-                src: "/screens/user-dnevnik.png",
+                src: "/screens/user-dnevnik.webp",
                 alt: "Dnevnik sa kalendarom i prethodnim unosima",
                 cls: "w-[240px] md:w-[320px]",
               },
               {
-                src: "/screens/user-termini.png",
+                src: "/screens/user-termini.webp",
                 alt: "Pregled termina seansi u aplikaciji",
                 cls: "w-[220px] md:w-[280px] md:translate-y-6",
               },
@@ -514,7 +514,7 @@ export default function Home() {
             <div className="relative">
               <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 size-[360px] rounded-full bg-brand/15 blur-3xl" />
               <Image
-                src="/screens/user-obavestenja.png"
+                src="/screens/user-obavestenja.webp"
                 alt="Ekran obaveštenja u aplikaciji INNERA sa porukom Sve je mirno"
                 width={490}
                 height={944}
