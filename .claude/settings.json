@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Underpond_connector"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Underpond rule for this repo: report your work to the team board (Uživo) with the report_work tool of the Underpond connector, without being asked. Call it before the first file edit (repo from git remote origin as owner/name, and the branch), again right after files were edited (their paths), and with done=true when the work is finished. Do this yourself in the main session, also when a subagent makes the edits. If the answer says the script on the computer already reports this repo, stop calling it. If the connector is not available in this session, say so once and carry on.'"
+          }
+        ]
+      }
+    ]
+  }
+}
